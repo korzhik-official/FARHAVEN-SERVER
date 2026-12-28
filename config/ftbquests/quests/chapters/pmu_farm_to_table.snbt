@@ -1,0 +1,518 @@
+{
+	"autofocus_id": "4CAA2FBD14BE994C",
+	"default_hide_dependency_lines": false,
+	"default_quest_shape": "circle",
+	"filename": "pmu_farm_to_table",
+	"group": "20DCDEC65F1913D8",
+	"hide_quest_until_deps_complete": false,
+	"icon": {
+		"id": "croptopia:pizza"
+	},
+	"id": "44076D24FFB092BF",
+	"order_index": 1,
+	"quest_links": [ ],
+	"quests": [
+		{
+			"id": "4CAA2FBD14BE994C",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "2FA00EE78469A122",
+					"item": {
+						"count": 1,
+						"id": "croptopia:tomato_seed"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "017AFB74CDC98094",
+					"item": {
+						"count": 1,
+						"id": "croptopia:onion_seed"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "011E4C0C206B13B1",
+					"item": {
+						"count": 1,
+						"id": "croptopia:rice_seed"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": 0.0d,
+			"dependencies": [ ],
+			"icon": {
+				"id": "croptopia:tomato_seed"
+			},
+			"rewards": [
+				{
+					"id": "4844C0BCC28BC154",
+					"type": "xp",
+					"xp": 30
+				}
+			]
+		},
+		{
+			"id": "466B940FCF60A161",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 8L,
+					"id": "27B011D0D8B23C55",
+					"item": {
+						"count": 1,
+						"id": "croptopia:tomato"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 8L,
+					"id": "400AF7A4171646F2",
+					"item": {
+						"count": 1,
+						"id": "croptopia:onion"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 8L,
+					"id": "631FA6B4B2F7B2D8",
+					"item": {
+						"count": 1,
+						"id": "croptopia:rice"
+					},
+					"type": "item"
+				}
+			],
+			"x": 4.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"4CAA2FBD14BE994C"
+			],
+			"icon": {
+				"id": "croptopia:tomato"
+			},
+			"rewards": [
+				{
+					"id": "35863B4EE79927C0",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "601BBE4A01B5AD45",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "4599B19BEE53C717",
+					"item": {
+						"count": 1,
+						"id": "croptopia:frying_pan"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "30E519F738ADFB30",
+					"item": {
+						"count": 1,
+						"id": "croptopia:cooking_pot"
+					},
+					"type": "item"
+				}
+			],
+			"x": 6.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"466B940FCF60A161"
+			],
+			"icon": {
+				"id": "croptopia:frying_pan"
+			},
+			"rewards": [
+				{
+					"id": "79CFB14E57494ABE",
+					"type": "xp",
+					"xp": 30
+				}
+			]
+		},
+		{
+			"id": "0BA1DAEE9B6B382A",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "26D788E797A75FE7",
+					"item": {
+						"count": 1,
+						"id": "croptopia:flour"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "31E96AE2D865CD0E",
+					"item": {
+						"count": 1,
+						"id": "croptopia:dough"
+					},
+					"type": "item"
+				}
+			],
+			"x": 8.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"601BBE4A01B5AD45"
+			],
+			"icon": {
+				"id": "croptopia:flour"
+			},
+			"rewards": [
+				{
+					"id": "60702613F214535A",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "5E782EC8BFDAF6D0",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "44F98CF5D8D0FBF9",
+					"item": {
+						"count": 1,
+						"id": "croptopia:food_press"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "7AF6E39DED3E9A42",
+					"item": {
+						"count": 1,
+						"id": "croptopia:olive_oil"
+					},
+					"type": "item"
+				}
+			],
+			"x": 8.0d,
+			"y": 3.0d,
+			"dependencies": [
+				"601BBE4A01B5AD45"
+			],
+			"icon": {
+				"id": "croptopia:food_press"
+			},
+			"rewards": [
+				{
+					"id": "38F572E86D913AF4",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "32A74174C810F8AF",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "14166A5151F898C4",
+					"item": {
+						"count": 1,
+						"id": "croptopia:pizza"
+					},
+					"type": "item"
+				}
+			],
+			"x": 10.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"0BA1DAEE9B6B382A"
+			],
+			"icon": {
+				"id": "croptopia:pizza"
+			},
+			"rewards": [
+				{
+					"id": "141980AC2B82EA55",
+					"type": "xp",
+					"xp": 50
+				}
+			]
+		},
+		{
+			"id": "6EBB734F52D14F67",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "4504FBB72F0E8CF0",
+					"item": {
+						"count": 1,
+						"id": "croptopia:sushi"
+					},
+					"type": "item"
+				}
+			],
+			"x": 6.0d,
+			"y": -3.0d,
+			"dependencies": [
+				"466B940FCF60A161"
+			],
+			"icon": {
+				"id": "croptopia:sushi"
+			},
+			"rewards": [
+				{
+					"id": "6ECA3AB8FA3265B2",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "78500063403C76D6",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "7FA3DA7F033E56C9",
+					"item": {
+						"count": 1,
+						"id": "croptopia:fruit_salad"
+					},
+					"type": "item"
+				}
+			],
+			"x": 8.0d,
+			"y": -3.0d,
+			"dependencies": [
+				"601BBE4A01B5AD45"
+			],
+			"icon": {
+				"id": "croptopia:fruit_salad"
+			},
+			"rewards": [
+				{
+					"id": "66A9077EC54D3AD2",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "483EB7C25C383C4F",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "4F081CDCD685BD2D",
+					"item": {
+						"count": 1,
+						"id": "croptopia:peanut_butter_and_jam"
+					},
+					"type": "item"
+				}
+			],
+			"x": 10.0d,
+			"y": 3.0d,
+			"dependencies": [
+				"0BA1DAEE9B6B382A",
+				"5E782EC8BFDAF6D0"
+			],
+			"icon": {
+				"id": "croptopia:peanut_butter_and_jam"
+			},
+			"rewards": [
+				{
+					"id": "34067AE43A31349D",
+					"type": "xp",
+					"xp": 50
+				}
+			]
+		},
+		{
+			"id": "2D551C4C57D70A46",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "34C11B10915CD972",
+					"item": {
+						"count": 1,
+						"id": "solcarrot:food_book"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": 3.0d,
+			"dependencies": [ ],
+			"icon": {
+				"id": "solcarrot:food_book"
+			},
+			"rewards": [
+				{
+					"id": "1F3C2D73023D2873",
+					"type": "xp",
+					"xp": 30
+				}
+			]
+		},
+		{
+			"id": "4D0858E848B6ADDE",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "0A08130C66F0B3F2",
+					"item": {
+						"count": 1,
+						"id": "croptopia:pizza"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "5C7320ECBA19478D",
+					"item": {
+						"count": 1,
+						"id": "croptopia:sushi"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "33E9A84EFA2A55E8",
+					"item": {
+						"count": 1,
+						"id": "croptopia:fruit_salad"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "7FF1926A5592E03C",
+					"item": {
+						"count": 1,
+						"id": "croptopia:peanut_butter_and_jam"
+					},
+					"type": "item"
+				}
+			],
+			"x": 12.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"32A74174C810F8AF",
+				"6EBB734F52D14F67",
+				"78500063403C76D6",
+				"483EB7C25C383C4F",
+				"2D551C4C57D70A46"
+			],
+			"icon": {
+				"id": "croptopia:pizza"
+			},
+			"rewards": [
+				{
+					"id": "2FA3DC637C90979C",
+					"type": "xp",
+					"xp": 80
+				}
+			]
+		},
+		{
+			"id": "4663827985DA1712",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "34163A5B299033FA",
+					"item": {
+						"count": 1,
+						"id": "farmersdelight:cutting_board"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "542E25989BE368F0",
+					"item": {
+						"count": 1,
+						"id": "farmersdelight:iron_knife"
+					},
+					"type": "item"
+				}
+			],
+			"x": 6.0d,
+			"y": 6.0d,
+			"dependencies": [
+				"601BBE4A01B5AD45"
+			],
+			"icon": {
+				"id": "farmersdelight:cutting_board"
+			},
+			"rewards": [
+				{
+					"id": "4B2E848186DEDA7E",
+					"type": "xp",
+					"xp": 30
+				}
+			]
+		},
+		{
+			"id": "6E88D08FA777E6C2",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "4B3DE4B2F77446D4",
+					"item": {
+						"count": 1,
+						"id": "croptopia:the_big_breakfast"
+					},
+					"type": "item"
+				}
+			],
+			"x": 14.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"4D0858E848B6ADDE",
+				"4663827985DA1712"
+			],
+			"icon": {
+				"id": "croptopia:the_big_breakfast"
+			},
+			"rewards": [
+				{
+					"id": "30C1F34C974C2456",
+					"type": "xp",
+					"xp": 100
+				}
+			]
+		}
+	]
+}

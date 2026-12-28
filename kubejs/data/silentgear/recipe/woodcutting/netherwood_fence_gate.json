@@ -1,0 +1,16 @@
+{
+  "type": "corail_woodcutter:woodcutting",
+  "ingredient": {
+    "item": "silentgear:netherwood_planks"
+  },
+  "result": {
+    "id": "silentgear:netherwood_fence_gate",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "corail_woodcutter"
+    }
+  ]
+}

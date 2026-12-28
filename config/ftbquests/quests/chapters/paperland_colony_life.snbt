@@ -1,0 +1,181 @@
+{
+	"autofocus_id": "4A1F9C239056ACBE",
+	"default_hide_dependency_lines": false,
+	"default_quest_shape": "circle",
+	"filename": "paperland_colony_life",
+	"group": "1EED5585047FE151",
+	"hide_quest_until_deps_complete": false,
+	"icon": {
+		"id": "immersive_melodies:lute"
+	},
+	"id": "57C3A787DD0D4412",
+	"order_index": 3,
+	"quest_links": [ ],
+	"quests": [
+		{
+			"id": "4A1F9C239056ACBE",
+			"icon": {
+				"id": "doggytalents:training_treat"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 3L,
+					"id": "586A26C4B1334767",
+					"item": {
+						"count": 1,
+						"id": "doggytalents:training_treat"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "47FFCC34848D39CB",
+					"item": {
+						"count": 1,
+						"id": "doggytalents:food_bowl"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": -3.0d,
+			"dependencies": [ ],
+			"rewards": [
+				{
+					"id": "5E04629A9DBCAC9D",
+					"type": "xp",
+					"xp": 25
+				}
+			]
+		},
+		{
+			"id": "2D10BFB95A7AE865",
+			"icon": {
+				"id": "brewinandchewin:keg"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "1CA8A943C69CBC16",
+					"item": {
+						"count": 1,
+						"id": "brewinandchewin:keg"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "57ABC06FC00F52DB",
+					"item": {
+						"count": 1,
+						"id": "brewinandchewin:tankard"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": 0.0d,
+			"dependencies": [ ],
+			"rewards": [
+				{
+					"id": "6B049A749DFF0E65",
+					"type": "xp",
+					"xp": 25
+				}
+			]
+		},
+		{
+			"id": "6CD7F14BBF10F60F",
+			"icon": {
+				"id": "brewinandchewin:ham_and_cheese_sandwich"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "53440B2231189FC3",
+					"item": {
+						"count": 1,
+						"id": "brewinandchewin:ham_and_cheese_sandwich"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "224E0CEBF67FC7CE",
+					"item": {
+						"count": 1,
+						"id": "brewinandchewin:cocoa_fudge"
+					},
+					"type": "item"
+				}
+			],
+			"x": 4.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"2D10BFB95A7AE865"
+			],
+			"rewards": [
+				{
+					"id": "47F4889947C2A3C9",
+					"type": "xp",
+					"xp": 35
+				}
+			]
+		},
+		{
+			"id": "5D707030994095D4",
+			"icon": {
+				"id": "immersive_melodies:flute"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "027D3E0D51EAA43A",
+					"item": {
+						"count": 1,
+						"id": "immersive_melodies:flute"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": 3.0d,
+			"dependencies": [ ],
+			"rewards": [
+				{
+					"id": "4B357804C2563B53",
+					"type": "xp",
+					"xp": 25
+				}
+			]
+		},
+		{
+			"id": "0E2D93CB9715F63A",
+			"tasks": [
+				{
+					"id": "10C10C3DD3D332C2",
+					"type": "advancement",
+					"advancement": "doggytalents:dtn_core/train_dog",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "6FA7849A1CFA0C2E",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 3.0,
+			"y": 7.0
+		}
+	]
+}

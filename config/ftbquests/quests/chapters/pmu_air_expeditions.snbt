@@ -1,0 +1,428 @@
+{
+	"autofocus_id": "2B755834A08678C2",
+	"default_hide_dependency_lines": false,
+	"default_quest_shape": "circle",
+	"filename": "pmu_air_expeditions",
+	"group": "20DCDEC65F1913D8",
+	"hide_quest_until_deps_complete": false,
+	"icon": {
+		"id": "immersive_aircraft:airship"
+	},
+	"id": "4C9680BED93EEB3A",
+	"order_index": 2,
+	"quest_links": [ ],
+	"quests": [
+		{
+			"id": "2B755834A08678C2",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 2L,
+					"id": "56D6399D5476762F",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:hull"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 2L,
+					"id": "16337EC41996ECB5",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:sail"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": 0.0d,
+			"dependencies": [ ],
+			"icon": {
+				"id": "immersive_aircraft:hull"
+			},
+			"rewards": [
+				{
+					"id": "2B548B74C38B4EA7",
+					"type": "xp",
+					"xp": 30
+				}
+			]
+		},
+		{
+			"id": "4B787C39214C2AB8",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "7AEA027D0EF79AFA",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:propeller"
+					},
+					"type": "item"
+				}
+			],
+			"x": 4.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"2B755834A08678C2"
+			],
+			"icon": {
+				"id": "immersive_aircraft:propeller"
+			},
+			"rewards": [
+				{
+					"id": "3B05F56196DDB18E",
+					"type": "xp",
+					"xp": 30
+				}
+			]
+		},
+		{
+			"id": "6F6CF277DAE7B4E3",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "2CD0C0B088E4D966",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:gyrodyne"
+					},
+					"type": "item"
+				}
+			],
+			"x": 6.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"4B787C39214C2AB8"
+			],
+			"icon": {
+				"id": "immersive_aircraft:gyrodyne"
+			},
+			"rewards": [
+				{
+					"id": "14BD37A6AE4C85E2",
+					"type": "xp",
+					"xp": 60
+				}
+			]
+		},
+		{
+			"id": "1BF2638B1158A797",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "3F39AB235558F782",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:engine"
+					},
+					"type": "item"
+				}
+			],
+			"x": 4.0d,
+			"y": 3.0d,
+			"dependencies": [
+				"2B755834A08678C2"
+			],
+			"icon": {
+				"id": "immersive_aircraft:engine"
+			},
+			"rewards": [
+				{
+					"id": "15BEB14560249764",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "6152C0FD2F53040A",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "57C15A402388F227",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:airship"
+					},
+					"type": "item"
+				}
+			],
+			"x": 8.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"1BF2638B1158A797",
+				"6F6CF277DAE7B4E3"
+			],
+			"icon": {
+				"id": "immersive_aircraft:airship"
+			},
+			"rewards": [
+				{
+					"id": "1CC30B511BAFFB92",
+					"type": "xp",
+					"xp": 70
+				}
+			]
+		},
+		{
+			"id": "1BED3768AC2BCC8E",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "2A98D357015FACB5",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:biplane"
+					},
+					"type": "item"
+				}
+			],
+			"x": 6.0d,
+			"y": 5.0d,
+			"dependencies": [
+				"1BF2638B1158A797",
+				"4B787C39214C2AB8"
+			],
+			"icon": {
+				"id": "immersive_aircraft:biplane"
+			},
+			"rewards": [
+				{
+					"id": "2D95C2E8BB648B5A",
+					"type": "xp",
+					"xp": 70
+				}
+			]
+		},
+		{
+			"id": "126466E771C80BEC",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "5474487639AAEAA8",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:eco_engine"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "172DF28F96D54551",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:enhanced_propeller"
+					},
+					"type": "item"
+				}
+			],
+			"x": 8.0d,
+			"y": 5.0d,
+			"dependencies": [
+				"1BED3768AC2BCC8E"
+			],
+			"icon": {
+				"id": "immersive_aircraft:eco_engine"
+			},
+			"rewards": [
+				{
+					"id": "40F5DF53338D5877",
+					"type": "xp",
+					"xp": 50
+				}
+			]
+		},
+		{
+			"id": "5F3F4A2FD211CB35",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "66606CB79EAC9CD6",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:improved_landing_gear"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "33314C4DD9F56EC0",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:hull_reinforcement"
+					},
+					"type": "item"
+				}
+			],
+			"x": 10.0d,
+			"y": 5.0d,
+			"dependencies": [
+				"126466E771C80BEC"
+			],
+			"icon": {
+				"id": "immersive_aircraft:improved_landing_gear"
+			},
+			"rewards": [
+				{
+					"id": "2A3C08DA16179B19",
+					"type": "xp",
+					"xp": 50
+				}
+			]
+		},
+		{
+			"id": "6B77BD88B467CA42",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "3FB110AF3D5CBB7C",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:cargo_airship"
+					},
+					"type": "item"
+				}
+			],
+			"x": 12.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"6152C0FD2F53040A"
+			],
+			"icon": {
+				"id": "immersive_aircraft:cargo_airship"
+			},
+			"rewards": [
+				{
+					"id": "7045642E6D3A75FE",
+					"type": "xp",
+					"xp": 100
+				}
+			]
+		},
+		{
+			"id": "54F33AE3700B1451",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "3350F19FCE525476",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:quadrocopter"
+					},
+					"type": "item"
+				}
+			],
+			"x": 8.0d,
+			"y": -5.0d,
+			"dependencies": [
+				"6F6CF277DAE7B4E3"
+			],
+			"icon": {
+				"id": "immersive_aircraft:quadrocopter"
+			},
+			"rewards": [
+				{
+					"id": "24DC2A0969A574E2",
+					"type": "xp",
+					"xp": 60
+				}
+			]
+		},
+		{
+			"id": "0D0E574059B1FF95",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "163B3D34C4FF9749",
+					"item": {
+						"count": 1,
+						"id": "immersive_aircraft:telescope"
+					},
+					"type": "item"
+				}
+			],
+			"x": 10.0d,
+			"y": 8.0d,
+			"dependencies": [
+				"1BED3768AC2BCC8E"
+			],
+			"icon": {
+				"id": "immersive_aircraft:telescope"
+			},
+			"rewards": [
+				{
+					"id": "25578A7F5DCC2382",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "64AA8680C3B50386",
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 32L,
+					"id": "643E4EC17B55BF6A",
+					"item": {
+						"count": 1,
+						"id": "minecraft:charcoal"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 16L,
+					"id": "435C1C1CA23DE541",
+					"item": {
+						"count": 1,
+						"id": "minecraft:bread"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 8L,
+					"id": "3FF8558214E82863",
+					"item": {
+						"count": 1,
+						"id": "minecraft:iron_ingot"
+					},
+					"type": "item"
+				}
+			],
+			"x": 14.0d,
+			"y": 3.0d,
+			"dependencies": [
+				"6B77BD88B467CA42",
+				"5F3F4A2FD211CB35",
+				"0D0E574059B1FF95"
+			],
+			"icon": {
+				"id": "minecraft:charcoal"
+			},
+			"rewards": [
+				{
+					"id": "4305400C04ADA496",
+					"type": "xp",
+					"xp": 100
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,501 @@
+{
+	"id": "1FC6AC566FBBB615",
+	"filename": "paperland_verified_challenges",
+	"group": "1EED5585047FE151",
+	"order_index": 10,
+	"icon": {
+		"id": "minecraft:trial_key"
+	},
+	"quests": [
+		{
+			"id": "0796A44111B2A568",
+			"tasks": [
+				{
+					"id": "3B62AD4944328C0F",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/minecraft_trials_edition",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "54E2AA9FBD790396",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 0.0,
+			"y": 0.0
+		},
+		{
+			"id": "282AB062A82FED49",
+			"tasks": [
+				{
+					"id": "45626BF1241FF8DA",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/under_lock_and_key",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "225A5E25310616B5",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [
+				"0796A44111B2A568"
+			],
+			"x": 3.0,
+			"y": 0.0
+		},
+		{
+			"id": "2161EE6CB3FFD404",
+			"tasks": [
+				{
+					"id": "2E92CA39844DC110",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/revaulting",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "56F1BC90F31C8458",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [
+				"282AB062A82FED49"
+			],
+			"x": 6.0,
+			"y": 0.0
+		},
+		{
+			"id": "58E3314D9E42F89B",
+			"tasks": [
+				{
+					"id": "76C063B5158234B4",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/who_needs_rockets",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "0380F74310138219",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 9.0,
+			"y": 0.0
+		},
+		{
+			"id": "2380AEBE412063C2",
+			"tasks": [
+				{
+					"id": "703F2A2146B4C6A5",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/lighten_up",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "1E6632252B4E44D1",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 12.0,
+			"y": 0.0
+		},
+		{
+			"id": "1B85582B6D49AF6C",
+			"tasks": [
+				{
+					"id": "517ACAE06F18C135",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/crafters_crafting_crafters",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "00350306C76680FA",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 15.0,
+			"y": 0.0
+		},
+		{
+			"id": "71F363FE3A15BD4E",
+			"tasks": [
+				{
+					"id": "0BC05BD65BED0244",
+					"type": "advancement",
+					"advancement": "minecraft:husbandry/fishy_business",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "2254A1835D589B1E",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 0.0,
+			"y": 3.0
+		},
+		{
+			"id": "73057AB48AC2B658",
+			"tasks": [
+				{
+					"id": "29F90FFC828174D5",
+					"type": "advancement",
+					"advancement": "minecraft:husbandry/breed_an_animal",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "53E5C22127A8978A",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 3.0,
+			"y": 3.0
+		},
+		{
+			"id": "4B996907895E5CFF",
+			"tasks": [
+				{
+					"id": "24CE7A4784798358",
+					"type": "advancement",
+					"advancement": "minecraft:husbandry/tame_an_animal",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "4A0E1B23572E3B01",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 6.0,
+			"y": 3.0
+		},
+		{
+			"id": "27A7B36E477994B2",
+			"tasks": [
+				{
+					"id": "7E129A782062170B",
+					"type": "advancement",
+					"advancement": "minecraft:husbandry/repair_wolf_armor",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "6F33A7B829A2D13A",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 9.0,
+			"y": 3.0
+		},
+		{
+			"id": "670A6C0A05292681",
+			"tasks": [
+				{
+					"id": "481DD16F05220B0C",
+					"type": "advancement",
+					"advancement": "minecraft:husbandry/leash_all_frog_variants",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "76D4D8BE8D327547",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 12.0,
+			"y": 3.0
+		},
+		{
+			"id": "45EF0367357934B7",
+			"tasks": [
+				{
+					"id": "51FC7F19C77DF683",
+					"type": "advancement",
+					"advancement": "minecraft:husbandry/allay_deliver_cake_to_note_block",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "6FA4BE1AFD75BF03",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 15.0,
+			"y": 3.0
+		},
+		{
+			"id": "0A7362B547672A73",
+			"tasks": [
+				{
+					"id": "78B7DEE6C14EF067",
+					"type": "advancement",
+					"advancement": "minecraft:husbandry/wax_on",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "4377F2DC1BA4794C",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 0.0,
+			"y": 6.0
+		},
+		{
+			"id": "743D8BFB1C2FB9C5",
+			"tasks": [
+				{
+					"id": "005D9603AF562D49",
+					"type": "advancement",
+					"advancement": "minecraft:husbandry/wax_off",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "62D200FF324332DE",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 3.0,
+			"y": 6.0
+		},
+		{
+			"id": "11A0E17BC45CA7F2",
+			"tasks": [
+				{
+					"id": "60803BA198217CC0",
+					"type": "advancement",
+					"advancement": "minecraft:nether/return_to_sender",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "1E51512A22DF7D26",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 6.0,
+			"y": 6.0
+		},
+		{
+			"id": "27569AE27756657A",
+			"tasks": [
+				{
+					"id": "51B6CDA8BFE09421",
+					"type": "advancement",
+					"advancement": "minecraft:nether/ride_strider",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "11214B40FB32008D",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 9.0,
+			"y": 6.0
+		},
+		{
+			"id": "339829213057EFAB",
+			"tasks": [
+				{
+					"id": "22C8E58E1302C0B5",
+					"type": "advancement",
+					"advancement": "minecraft:nether/charge_respawn_anchor",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "4317D449CE3D6903",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 12.0,
+			"y": 6.0
+		},
+		{
+			"id": "217DA6268E1BA746",
+			"tasks": [
+				{
+					"id": "0EE145A36DA84132",
+					"type": "advancement",
+					"advancement": "minecraft:end/levitate",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "7AEECD2C3C36D5B7",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 15.0,
+			"y": 6.0
+		},
+		{
+			"id": "031B15E58671E3D7",
+			"tasks": [
+				{
+					"id": "231EBCCCF48728AF",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/totem_of_undying",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "172A2F66A39EDF3F",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 0.0,
+			"y": 9.0
+		},
+		{
+			"id": "1174B36D0F599F9C",
+			"tasks": [
+				{
+					"id": "66FF0D8D7478A592",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/shoot_arrow",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "57F8B90AC9906013",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 3.0,
+			"y": 9.0
+		},
+		{
+			"id": "7EC1861B5FC25050",
+			"tasks": [
+				{
+					"id": "2C818002D02A2DDA",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/sniper_duel",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "2AD866A60F00F7D4",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 6.0,
+			"y": 9.0
+		},
+		{
+			"id": "42E9407F075CE0DE",
+			"tasks": [
+				{
+					"id": "053D3115EB3C47E6",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/honey_block_slide",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "3EBC3FFB6A0E2113",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 9.0,
+			"y": 9.0
+		},
+		{
+			"id": "7B22E57B6A6802F1",
+			"tasks": [
+				{
+					"id": "51A0888BB833FA6C",
+					"type": "advancement",
+					"advancement": "minecraft:adventure/fall_from_world_height",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "4E88B75AA7B4787A",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 12.0,
+			"y": 9.0
+		}
+	],
+	"quest_links": [ ],
+	"default_hide_dependency_lines": false,
+	"autofocus_id": "0796A44111B2A568"
+}

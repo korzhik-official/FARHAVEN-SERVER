@@ -1,0 +1,975 @@
+{
+  "id": "0E9AED767FC2F361",
+  "filename": "farhaven_bwg",
+  "group": "1119A65207A12DE6",
+  "order_index": 1,
+  "icon": {
+    "id": "biomeswevegone:jacaranda_sapling"
+  },
+  "default_quest_shape": "circle",
+  "default_hide_dependency_lines": false,
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_details_until_startable": false,
+  "quests": [
+    {
+      "id": "25DD03BB4F9BA616",
+      "icon": {
+        "id": "minecraft:shears"
+      },
+      "x": 6.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:shears",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "4EE28A468829733F"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false,
+          "id": "5EF1F52F7C07565E"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4D7190E9F425E51A",
+          "type": "xp",
+          "xp": 10
+        },
+        {
+          "id": "6001FCD6D97859B7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:flower_pot",
+            "count": 1
+          },
+          "count": 4
+        },
+        {
+          "id": "4B73013389B8C3AF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "7F6A122477BA29B8"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "415947AE95437532",
+      "icon": {
+        "id": "biomeswevegone:white_sakura_sapling"
+      },
+      "x": 0.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "biomeswevegone:white_sakura_sapling"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:sakura_grove",
+          "id": "0B35AF7B1907AEBD"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "46ED945AC794A72F",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "105FA94D041EC8B5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:pink_dye",
+            "count": 1
+          },
+          "count": 8
+        },
+        {
+          "id": "7726FE5DA542AF13",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:canvas_rug",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "5219B4A5A541982C",
+      "icon": {
+        "id": "biomeswevegone:jacaranda_sapling"
+      },
+      "x": 4.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "biomeswevegone:jacaranda_sapling"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:jacaranda_jungle",
+          "id": "222725DAC6971596"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "21B6BF5469DA12ED",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "3FF34FBC84E7DC88",
+          "type": "item",
+          "item": {
+            "id": "minecraft:purple_dye",
+            "count": 1
+          },
+          "count": 8
+        },
+        {
+          "id": "0B24B153DA176CAB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glow_berries",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "2A95B7E0F717542D",
+      "icon": {
+        "id": "biomeswevegone:redwood_sapling"
+      },
+      "x": 8.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "biomeswevegone:redwood_sapling"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:redwood_thicket",
+          "id": "68AA985C6FC179C6"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "657D661469B45922",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "049C4367703ED68E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:scaffolding",
+            "count": 1
+          },
+          "count": 24
+        },
+        {
+          "id": "067917876E1D88FF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:chain",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "1B6227E326495045",
+      "icon": {
+        "id": "biomeswevegone:witch_hazel_sapling"
+      },
+      "x": 12.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "biomeswevegone:witch_hazel_sapling"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:weeping_witch_forest",
+          "id": "4BB1DF19F18D64E2"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "11797646826D91C8",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "63DB4CF67B6E2369",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "5BFC211B171988DA",
+          "type": "item",
+          "item": {
+            "id": "minecraft:red_mushroom",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "6C7863200DE6919F",
+      "icon": {
+        "id": "biomeswevegone:blue_enchanted_sapling"
+      },
+      "x": 0.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "biomeswevegone:blue_enchanted_sapling"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:enchanted_tangle",
+          "id": "47AE27CA356A93C4"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "36EBB414CA35B0D1",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "4AC73E88DB8458F6",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glowstone_dust",
+            "count": 1
+          },
+          "count": 8
+        },
+        {
+          "id": "51D8127F1D6E8C56",
+          "type": "item",
+          "item": {
+            "id": "minecraft:blue_dye",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "08C6F5E7535DAB43",
+      "icon": {
+        "id": "biomeswevegone:yucca_sapling"
+      },
+      "x": 4.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "biomeswevegone:yucca_sapling"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:mojave_desert",
+          "id": "181583FD0C3DE39D"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "57A5B720CD88C0D3",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "39D2747D2800BFC5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:cactus",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "072DEA1B393388A5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:green_dye",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "75FBE6A1F7C2D195",
+      "icon": {
+        "id": "minecraft:sandstone"
+      },
+      "x": 8.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "minecraft:sandstone"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:windswept_desert",
+          "id": "46F649ADEE568CA0"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "0E0CF58A4F0CB51F",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "115E9DFF7CF0A6F9",
+          "type": "item",
+          "item": {
+            "id": "minecraft:cut_sandstone",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "197D8715FBDCDD1B",
+          "type": "item",
+          "item": {
+            "id": "minecraft:dead_bush",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "4CEC79A66241B90C",
+      "icon": {
+        "id": "minecraft:packed_ice"
+      },
+      "x": 12.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "minecraft:packed_ice"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:shattered_glacier",
+          "id": "36ED8C926662A575"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "068D048A0BCF08B4",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "22F81D8F9232A5EF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:packed_ice",
+            "count": 1
+          },
+          "count": 24
+        },
+        {
+          "id": "2FA762FF134A3908",
+          "type": "item",
+          "item": {
+            "id": "minecraft:snow_block",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "71AF7865A49BF935",
+      "icon": {
+        "id": "biomeswevegone:orange_birch_sapling"
+      },
+      "x": 0.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "biomeswevegone:orange_birch_sapling"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:howling_peaks",
+          "id": "044131ADA1D5AFFA"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "06FF49DCFD1F396E",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "51C01405815AF310",
+          "type": "item",
+          "item": {
+            "id": "supplementaries:rope",
+            "count": 1
+          },
+          "count": 24
+        },
+        {
+          "id": "5F0EC97022754E9F",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:hot_cocoa",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "1FCD5ABA3AFD5066",
+      "icon": {
+        "id": "minecraft:sand"
+      },
+      "x": 4.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "minecraft:sand"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:rainbow_beach",
+          "id": "75419365F7839C74"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5E97AB5698CAA519",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "23EF6516FB5C30F0",
+          "type": "item",
+          "item": {
+            "id": "minecraft:white_concrete_powder",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "0FBFD6FA85533032",
+          "type": "item",
+          "item": {
+            "id": "minecraft:cyan_dye",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "05CD59361E36311C",
+      "icon": {
+        "id": "biomeswevegone:white_mangrove_sapling"
+      },
+      "x": 8.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "biomeswevegone:white_mangrove_sapling"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:white_mangrove_marshes",
+          "id": "49E9D9E52BACFD5D"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "3DA8CD949327C4DE",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "1CEC311677D22C64",
+          "type": "item",
+          "item": {
+            "id": "minecraft:mud_bricks",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "4170862BF535AE1F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lily_pad",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "4D925E228986B2A2",
+      "icon": {
+        "id": "minecraft:oak_sapling"
+      },
+      "x": 12.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "minecraft:oak_sapling"
+          },
+          "type": "biome",
+          "biome": "biomeswevegone:pumpkin_valley",
+          "id": "2628FAE514810529"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4D29C265642E2E24",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "28F514D4ADB690B2",
+          "type": "item",
+          "item": {
+            "id": "minecraft:pumpkin_pie",
+            "count": 1
+          },
+          "count": 8
+        },
+        {
+          "id": "4116203B92D988CB",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:tomato_seeds",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "481656855747F09F",
+      "icon": {
+        "id": "biomeswevegone:jacaranda_log"
+      },
+      "x": 0.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "biomeswevegone:jacaranda_log",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false,
+          "id": "0BB84A724ED17442"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "biomeswevegone:redwood_log",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false,
+          "id": "406BD2926B71961A"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "biomeswevegone:maple_log",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false,
+          "id": "044993F57F816550"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "10944D50E812D6A8",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "595335E0FB982EDD",
+          "type": "item",
+          "item": {
+            "id": "minecraft:stonecutter",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "7FB70B63B9FFF211",
+          "type": "item",
+          "item": {
+            "id": "minecraft:honeycomb",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "24329BF638EFF6BF",
+      "icon": {
+        "id": "biomeswevegone:blue_enchanted_sapling"
+      },
+      "x": 4.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "biomeswevegone:jacaranda_sapling",
+            "count": 1
+          },
+          "count": 2,
+          "consume_items": false,
+          "id": "2402B6B2C4AD857D"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "biomeswevegone:cypress_sapling",
+            "count": 1
+          },
+          "count": 2,
+          "consume_items": false,
+          "id": "74A4C3A6E0784355"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "biomeswevegone:blue_enchanted_sapling",
+            "count": 1
+          },
+          "count": 2,
+          "consume_items": false,
+          "id": "7ED1E0F7AA77D1AE"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "554C7AB77643EA3D",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "4256F600A24BE445",
+          "type": "item",
+          "item": {
+            "id": "minecraft:moss_block",
+            "count": 1
+          },
+          "count": 24
+        },
+        {
+          "id": "4CB0D3633D6527BA",
+          "type": "item",
+          "item": {
+            "id": "minecraft:rooted_dirt",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "633A845D3929066C",
+      "icon": {
+        "id": "biomeswevegone:black_rose"
+      },
+      "x": 8.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "biomeswevegone:black_rose",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "3118C5B03E1E3D0F"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "biomeswevegone:cyan_rose",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "08EEEF28938C5274"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "biomeswevegone:osiria_rose",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "2E11066AF5EFE6C4"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "79B6A928E5AB4FBE",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "0F6EF161B4072766",
+          "type": "item",
+          "item": {
+            "id": "minecraft:flower_pot",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "26D0E8E1880F1A89",
+          "type": "item",
+          "item": {
+            "id": "minecraft:honey_bottle",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "25DD03BB4F9BA616"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "323236CB31D6A429",
+      "icon": {
+        "id": "minecraft:filled_map"
+      },
+      "x": 12.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:filled_map",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "731DEE8207FA03F4"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "2FCBDB3E04D2BA85",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "4680D58BC2CA2526",
+          "type": "item",
+          "item": {
+            "id": "minecraft:item_frame",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "074F128768E323BF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glow_ink_sac",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "415947AE95437532",
+        "5219B4A5A541982C",
+        "2A95B7E0F717542D",
+        "1B6227E326495045",
+        "6C7863200DE6919F",
+        "08C6F5E7535DAB43",
+        "75FBE6A1F7C2D195",
+        "4CEC79A66241B90C",
+        "71AF7865A49BF935",
+        "1FCD5ABA3AFD5066",
+        "05CD59361E36311C",
+        "4D925E228986B2A2"
+      ],
+      "can_repeat": false,
+      "min_required_dependencies": 8
+    },
+    {
+      "id": "6BBD76041EE27BCB",
+      "icon": {
+        "id": "biomeswevegone:jacaranda_sapling"
+      },
+      "x": 0.0,
+      "y": 18.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:writable_book",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "05E0EC5C47365531"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "3367AD4E389C8FC1",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "258561F354217C9B",
+          "type": "item",
+          "item": {
+            "id": "sophisticatedbackpacks:pickup_upgrade",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "48FB4C21D62FBD30",
+          "type": "item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "323236CB31D6A429",
+        "481656855747F09F",
+        "24329BF638EFF6BF",
+        "633A845D3929066C"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    }
+  ],
+  "quest_links": [],
+  "images": [
+    {
+      "id": "06605DCD0D4CF7F5",
+      "x": 6.0,
+      "y": -4.2,
+      "width": 8.0,
+      "height": 4.129166666666666,
+      "image": "farhaven:textures/quests/bwg.png",
+      "rotation": 0.0,
+      "alpha": 255,
+      "order": -10,
+      "position_locked": true
+    }
+  ],
+  "autofocus_id": "25DD03BB4F9BA616"
+}

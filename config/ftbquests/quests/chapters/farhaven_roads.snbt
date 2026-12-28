@@ -1,0 +1,785 @@
+{
+  "id": "677622091C042CCA",
+  "filename": "farhaven_roads",
+  "group": "1119A65207A12DE6",
+  "order_index": 4,
+  "icon": {
+    "id": "minecraft:bell"
+  },
+  "default_quest_shape": "circle",
+  "default_hide_dependency_lines": false,
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_details_until_startable": false,
+  "quests": [
+    {
+      "id": "3E21D862422A1F60",
+      "icon": {
+        "id": "minecraft:brush"
+      },
+      "x": 6.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:brush",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "61C0746EED4A9C26"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:bow",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "11AA4CE941A80C1C"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "677D6F96E70C3FB9",
+          "type": "xp",
+          "xp": 10
+        },
+        {
+          "id": "68A05194A3D3E046",
+          "type": "item",
+          "item": {
+            "id": "minecraft:brush",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "17D4A7DE05926087",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:chicken_sandwich",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "7F6A122477BA29B8"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "5CFE26C8ADDFEFDD",
+      "icon": {
+        "id": "minecraft:barrel"
+      },
+      "x": 0.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/find_tavern",
+          "criterion": "",
+          "id": "45B02303E917B6EC"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "299D56A91B70E025",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "6DE8FCC1880610B7",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:shepherds_pie",
+            "count": 1
+          },
+          "count": 4
+        },
+        {
+          "id": "7D2EBA89B05F4A91",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:apple_pie",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "4C62FDE4A1214335",
+      "icon": {
+        "id": "minecraft:brewing_stand"
+      },
+      "x": 4.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/find_witch_villa",
+          "criterion": "",
+          "id": "6D77A0080C05ACC9"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7304C6BC85FA029D",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "21E3AB884B1A69E8",
+          "type": "item",
+          "item": {
+            "id": "minecraft:brewing_stand",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "3B96D2E2ABD6F04A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:nether_wart",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "09F8364DEF4AF7BD",
+      "icon": {
+        "id": "minecraft:spider_eye"
+      },
+      "x": 8.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/find_toxic_lair",
+          "criterion": "",
+          "id": "31BBFFE64065EF09"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "0DF8830286A08B6F",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "5145F6F0800C30BB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:milk_bucket",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "40B773C7DFAEB3E9",
+          "type": "item",
+          "item": {
+            "id": "minecraft:spider_eye",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "375CA4220A6E5915",
+      "icon": {
+        "id": "minecraft:deepslate_bricks"
+      },
+      "x": 12.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/find_lone_citadel",
+          "criterion": "",
+          "id": "5F3D118C19B31DC3"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "50E8D4205C94A562",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "401DDE6B0313BCD0",
+          "type": "item",
+          "item": {
+            "id": "minecraft:deepslate_bricks",
+            "count": 1
+          },
+          "count": 64
+        },
+        {
+          "id": "7D7A8BF7F514D8B7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:soul_lantern",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "195DF62DF2D1190D",
+      "icon": {
+        "id": "minecraft:prismarine"
+      },
+      "x": 0.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/find_trident_trial_monument",
+          "criterion": "",
+          "id": "29718163EAD166F0"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "78D6D6FC2F63CFA2",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "6A028051955B2420",
+          "type": "item",
+          "item": {
+            "id": "minecraft:nautilus_shell",
+            "count": 1
+          },
+          "count": 2
+        },
+        {
+          "id": "0FC7CCA3AA11398D",
+          "type": "item",
+          "item": {
+            "id": "minecraft:dried_kelp_block",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "52456A7D738BB1F0",
+      "icon": {
+        "id": "minecraft:purpur_block"
+      },
+      "x": 4.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:end/find_end_castle",
+          "criterion": "",
+          "id": "24AFB39660435B49"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7FE82117C14B27F1",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "3B95DA4A896C9DC6",
+          "type": "item",
+          "item": {
+            "id": "minecraft:end_stone_bricks",
+            "count": 1
+          },
+          "count": 64
+        },
+        {
+          "id": "42473613467A60B7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:ender_pearl",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "7599027E659CF1B7",
+      "icon": {
+        "id": "minecraft:nether_bricks"
+      },
+      "x": 8.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:nether/find_keep",
+          "criterion": "",
+          "id": "00B1E9322C241B51"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "1668F7844B0A4BC9",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "4B65187C4A7EB472",
+          "type": "item",
+          "item": {
+            "id": "minecraft:crying_obsidian",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "229D560C37AC0C03",
+          "type": "item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "48A6B596D0B241AF",
+      "icon": {
+        "id": "minecraft:oak_sapling"
+      },
+      "x": 12.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "structure",
+          "structure": "towns_and_towers:village_forest",
+          "id": "1B95D526E80DB8B0"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5CF1375FE9B8D735",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "6AD8412FEAA50185",
+          "type": "item",
+          "item": {
+            "id": "minecraft:oak_leaves",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "1C644BFE11E693BC",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:canvas_sign",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "6E04D28C9F73E440",
+      "icon": {
+        "id": "minecraft:oak_boat"
+      },
+      "x": 0.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "type": "structure",
+          "structure": "towns_and_towers:village_ocean",
+          "id": "5932AB7C01765AAB"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "12170E540D6F66FE",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "67AC31C8EC5E4CF7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lead",
+            "count": 1
+          },
+          "count": 4
+        },
+        {
+          "id": "1100445196A15F90",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:baked_cod_stew",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "1D8A63A129B0B414",
+      "icon": {
+        "id": "minecraft:crossbow"
+      },
+      "x": 4.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "type": "structure",
+          "structure": "towns_and_towers:pillager_outpost_meadow",
+          "id": "3CB7C30C67051919"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "3855AED91BE40118",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "6032745EBC3672D7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:crossbow",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "19103E109A9E60FB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:spectral_arrow",
+            "count": 1
+          },
+          "count": 32
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "6E672B80FC3FF89A",
+      "icon": {
+        "id": "minecraft:breeze_rod"
+      },
+      "x": 8.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/kill_breeze_boss",
+          "criterion": "",
+          "id": "328C854A9E240AD2"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "211B3A4B1CEBDE90",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "4CEEA1B6CECAEC21",
+          "type": "item",
+          "item": {
+            "id": "minecraft:wind_charge",
+            "count": 1
+          },
+          "count": 24
+        },
+        {
+          "id": "0A130315B16337E7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "32261388BB877C2F",
+      "icon": {
+        "id": "minecraft:spider_eye"
+      },
+      "x": 12.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/kill_cave_spider_boss",
+          "criterion": "",
+          "id": "34A9E827C2E2E162"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "169256369DBEB075",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "06E6C610FC3D67BB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:fermented_spider_eye",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "62E0F910C3117872",
+          "type": "item",
+          "item": {
+            "id": "minecraft:golden_carrot",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "494393EF064F8D37",
+      "icon": {
+        "id": "minecraft:prismarine_shard"
+      },
+      "x": 0.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:adventure/kill_guardian_boss",
+          "criterion": "",
+          "id": "4631B2455A0DE0A4"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "79A023DE09D6D672",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "5A1E1632A7A2B222",
+          "type": "item",
+          "item": {
+            "id": "minecraft:prismarine_crystals",
+            "count": 1
+          },
+          "count": 24
+        },
+        {
+          "id": "7899A1BB1950168E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:sea_lantern",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "1ADD6F47C74C1E8F",
+      "icon": {
+        "id": "minecraft:phantom_membrane"
+      },
+      "x": 4.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "nova_structures:end/kill_phantom_boss",
+          "criterion": "",
+          "id": "7F029F2A4F883297"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "397E848D8608D887",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "13EE56951224AC08",
+          "type": "item",
+          "item": {
+            "id": "minecraft:phantom_membrane",
+            "count": 1
+          },
+          "count": 8
+        },
+        {
+          "id": "20B3F1FC508179BC",
+          "type": "item",
+          "item": {
+            "id": "minecraft:ender_pearl",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "3E21D862422A1F60"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "7FA0510192393039",
+      "icon": {
+        "id": "minecraft:filled_map"
+      },
+      "x": 8.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:filled_map",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "6DEF0E05E23732EC"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "150B13E204669152",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "180A5A968AE39B3A",
+          "type": "item",
+          "item": {
+            "id": "sophisticatedbackpacks:refill_upgrade",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "314624D6FC9FE23F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "5CFE26C8ADDFEFDD",
+        "4C62FDE4A1214335",
+        "09F8364DEF4AF7BD",
+        "375CA4220A6E5915",
+        "195DF62DF2D1190D",
+        "52456A7D738BB1F0",
+        "7599027E659CF1B7",
+        "48A6B596D0B241AF",
+        "6E04D28C9F73E440",
+        "1D8A63A129B0B414",
+        "6E672B80FC3FF89A",
+        "32261388BB877C2F",
+        "494393EF064F8D37",
+        "1ADD6F47C74C1E8F"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon",
+      "min_required_dependencies": 8
+    }
+  ],
+  "quest_links": [],
+  "images": [
+    {
+      "id": "53DE7C310B95D597",
+      "x": 6.0,
+      "y": -4.2,
+      "width": 8.0,
+      "height": 4.0,
+      "image": "minecraft:textures/painting/prairie_ride.png",
+      "rotation": 0.0,
+      "alpha": 255,
+      "order": -10,
+      "position_locked": true
+    }
+  ],
+  "autofocus_id": "3E21D862422A1F60"
+}

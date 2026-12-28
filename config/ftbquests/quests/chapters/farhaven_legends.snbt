@@ -1,0 +1,467 @@
+{
+  "id": "27E64E8EF802025E",
+  "filename": "farhaven_legends",
+  "group": "1119A65207A12DE6",
+  "order_index": 6,
+  "icon": {
+    "id": "minecraft:written_book"
+  },
+  "default_quest_shape": "circle",
+  "default_hide_dependency_lines": false,
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_details_until_startable": false,
+  "quests": [
+    {
+      "id": "6A2D0B6BE978781F",
+      "icon": {
+        "id": "minecraft:filled_map"
+      },
+      "x": 6.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:filled_map",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "4D18C0E3751E2604"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "0EB30147EE1AC80C",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "1A3C993D680E6387",
+          "type": "item",
+          "item": {
+            "id": "minecraft:flowering_azalea",
+            "count": 1
+          },
+          "count": 16
+        },
+        {
+          "id": "0551E8C0E3450529",
+          "type": "item",
+          "item": {
+            "id": "minecraft:beehive",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "323236CB31D6A429",
+        "10536FFC20037F20"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "012DA2DA722D4E48",
+      "icon": {
+        "id": "minecraft:bookshelf"
+      },
+      "x": 0.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:book",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "1D6DEAF69B1B929D"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false,
+          "id": "44AA67415E87C351"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "151AD22C14A77C5E",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "615122D0BE8BC91A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:quartz_block",
+            "count": 1
+          },
+          "count": 64
+        },
+        {
+          "id": "2B2416491187B073",
+          "type": "item",
+          "item": {
+            "id": "minecraft:sea_lantern",
+            "count": 1
+          },
+          "count": 32
+        }
+      ],
+      "dependencies": [
+        "4A1D5C89EB336304",
+        "7FA0510192393039"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "6946B18BA10E7860",
+      "icon": {
+        "id": "minecraft:prismarine_crystals"
+      },
+      "x": 4.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:water_bucket",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "1FD0D9D46B2160DB"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "48DC8644B27E93A8",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "1CDEA2DBD81539EB",
+          "type": "item",
+          "item": {
+            "id": "sophisticatedbackpacks:smelting_upgrade",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "59562CEE0B1E3C9E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal_block",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "11C7EB478DCB66BE",
+        "5923E8B2247A2318",
+        "0157B159503670EC"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "70908AC5AB9454BA",
+      "icon": {
+        "id": "minecraft:obsidian"
+      },
+      "x": 8.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:obsidian",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false,
+          "id": "71423673ED216275"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "06B7FD5E13409100",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "58EE82C7BD4AE659",
+          "type": "item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 1
+          },
+          "count": 4
+        },
+        {
+          "id": "467793D72C01A4C5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:gold_block",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "491DDB212BA4B910",
+        "64FC368BAB6A48C7"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "02B702073C3BDDC8",
+      "icon": {
+        "id": "minecraft:firework_rocket"
+      },
+      "x": 12.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:spyglass",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "1C6D7A400A38DA8C"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "3963641687AE2273",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "4AFEA11808D0980A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:phantom_membrane",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "5A9DD902EA2E82DB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:firework_rocket",
+            "count": 1
+          },
+          "count": 64
+        }
+      ],
+      "dependencies": [
+        "1443C139436DF510",
+        "27747AB18EF5FF0C"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "7337B5C5C99C8D87",
+      "icon": {
+        "id": "minecraft:emerald"
+      },
+      "x": 0.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false,
+          "id": "296290A6AD198B47"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false,
+          "id": "0C96ADFAB1665D55"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "2905ACDF48C8BA3B",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "00BB862D268B440D",
+          "type": "item",
+          "item": {
+            "id": "lightmanscurrency:coin_iron",
+            "count": 1
+          },
+          "count": 8
+        },
+        {
+          "id": "492634479B2DCA5A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:emerald",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "170F1EB8B16AD6B7"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "11BB179E902140E8",
+      "icon": {
+        "id": "minecraft:written_book"
+      },
+      "x": 4.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:written_book",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "1A86E3D090BFC103"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "1CB5B0F63BC8ACE7",
+          "type": "xp",
+          "xp": 300
+        },
+        {
+          "id": "63546BDE6D8D4418",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bookshelf",
+            "count": 1
+          },
+          "count": 24
+        },
+        {
+          "id": "0BE4E2B987ACFD1E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glow_item_frame",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "6A2D0B6BE978781F",
+        "012DA2DA722D4E48",
+        "6946B18BA10E7860",
+        "70908AC5AB9454BA",
+        "02B702073C3BDDC8",
+        "7337B5C5C99C8D87"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon",
+      "min_required_dependencies": 5
+    },
+    {
+      "id": "1385454AEAEACE75",
+      "icon": {
+        "id": "minecraft:nether_star"
+      },
+      "x": 8.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:written_book",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "63C529F1D0CEC3C7"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "0D317D33A9E0FC7D",
+          "type": "xp",
+          "xp": 400
+        },
+        {
+          "id": "73A530699933863A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "count": 3
+        },
+        {
+          "id": "3B4F406EA16EC419",
+          "type": "item",
+          "item": {
+            "id": "minecraft:nether_star",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "11BB179E902140E8",
+        "6BBD76041EE27BCB",
+        "11C6427E0D99B97A",
+        "595EC864FCC4D242",
+        "628CF4BA27C8F394"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    }
+  ],
+  "quest_links": [],
+  "images": [
+    {
+      "id": "38D1954739A7DB87",
+      "x": 6.0,
+      "y": -4.2,
+      "width": 8.0,
+      "height": 4.0,
+      "image": "minecraft:textures/painting/courbet.png",
+      "rotation": 0.0,
+      "alpha": 255,
+      "order": -10,
+      "position_locked": true
+    }
+  ],
+  "autofocus_id": "6A2D0B6BE978781F"
+}

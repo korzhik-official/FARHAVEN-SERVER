@@ -1,0 +1,14 @@
+# Project Minecolonies United: разнообразное питание даёт до 5 дополнительных сердец.
+[milestones]
+baseHearts = 10
+heartsPerMilestone = 1
+milestones = [10, 25, 50, 100, 200]
+
+[filtering]
+blacklist = []
+whitelist = []
+minimumFoodValue = 1
+
+[miscellaneous]
+resetOnDeath = false
+limitProgressionToSurvival = true

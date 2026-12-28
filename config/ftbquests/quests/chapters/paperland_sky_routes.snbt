@@ -1,0 +1,122 @@
+{
+	"autofocus_id": "1ED38679DC59C92B",
+	"default_hide_dependency_lines": false,
+	"default_quest_shape": "circle",
+	"filename": "paperland_sky_routes",
+	"group": "1EED5585047FE151",
+	"hide_quest_until_deps_complete": false,
+	"icon": {
+		"id": "man_of_many_planes:scarlet_biplane"
+	},
+	"id": "79D7AE71B8698976",
+	"order_index": 1,
+	"quest_links": [ ],
+	"quests": [
+		{
+			"id": "1ED38679DC59C92B",
+			"icon": {
+				"id": "man_of_many_planes:economy_plane"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "07A74E21BD53CB4A",
+					"item": {
+						"count": 1,
+						"id": "man_of_many_planes:economy_plane"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": -1.0d,
+			"dependencies": [ ],
+			"rewards": [
+				{
+					"id": "3A3AA63EE451B48F",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "7F39D3BAA4C18BCA",
+			"icon": {
+				"id": "man_of_many_planes:scarlet_biplane"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "42533E4E8624B725",
+					"item": {
+						"count": 1,
+						"id": "man_of_many_planes:scarlet_biplane"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": 2.0d,
+			"dependencies": [ ],
+			"rewards": [
+				{
+					"id": "6DEA1F1B9C558EEF",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "0BEA0F5779889EFA",
+			"tasks": [
+				{
+					"id": "1648791910407C7E",
+					"type": "item",
+					"item": {
+						"id": "immersive_aircraft:warship",
+						"count": 1
+					},
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "6D7C1260B74F5ED3",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 0.0,
+			"y": 6.0
+		},
+		{
+			"id": "21208B73274845A3",
+			"tasks": [
+				{
+					"id": "1190BFC4A7F0B8EF",
+					"type": "item",
+					"item": {
+						"id": "immersive_aircraft:nether_engine",
+						"count": 1
+					},
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "53EF87C7FEDECC5C",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 3.0,
+			"y": 6.0
+		}
+	]
+}
