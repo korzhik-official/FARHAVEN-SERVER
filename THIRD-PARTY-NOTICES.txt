@@ -1,0 +1,16 @@
+Farhaven 1.3.0 — third-party credits
+Maintainer: Prosto_ie_vce.
+Base: Project MineColonies United by FIegaIkCz (MIT), via the supplied PaperLand instance.
+https://www.curseforge.com/minecraft/modpacks/project-minecolonies-united
+Each third-party mod retains its own license and authorship.
+
+The manifest references 270 mods and 3 shaderpacks hosted on CurseForge.
+Create: Connected 1.3.3 by Lysine is obtained by the launcher from its official file; no Create: Connected binary or development archive is bundled in overrides.
+Project: https://www.curseforge.com/minecraft/mc-mods/create-connected
+Source: https://github.com/hlysine/create_connected/tree/c9eb83823253feb27d62f06d24fb0440bdb11f7e
+
+Three compatibility mods are bundled unchanged in overrides/mods:
+- PaperLand Compatibility 1.1.0 by PaperLand; metadata declares MIT.
+- Farhaven PMMO Thread Fix 1.0.1; MIT, source and license inside JAR.
+- Farhaven Compatibility Fixes 1.0.0; MIT, source and license inside JAR.
+Their CurseForge hosting / approved non-CurseForge status is NOT established. Resolve this before submission. A license declaration alone does not establish platform approval.
