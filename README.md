@@ -21,3 +21,5 @@ config/, defaultconfigs/, kubejs/, scripts/, server/ — добавлять то
 
 ## Авторство
 См. THIRD-PARTY-NOTICES.txt и LICENSE. Сторонние лицензии сохраняются. См. SERVER-TASKS.md для плана работ.
+
+CheiCode Created by Korzhik © 2026 CheiCode
