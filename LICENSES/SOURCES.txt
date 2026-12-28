@@ -1,0 +1,28 @@
+﻿Farhaven 1.3.0  |  Minecraft Java 1.21.1  |  NeoForge 21.1.269  |  Java 21
+Локальное исправление для входа на сервер. Неофициальная версия сборки.
+
+В журнале сервера ошибка «Failed encoding custom payload accessories:main»
+возникала при выборе сетевого кодека в owo-lib. Новая версия библиотеки
+исправляет эту ошибку. Вторая замена устраняет аналогичную проблему в
+Forgified Fabric API. Оба JAR получены с CurseForge без изменений.
+
+Было   owo-lib-neoforge-0.12.15.5-beta.1+1.21.jar
+Стало  owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar
+
+Было   forgified-fabric-api-0.116.15+2.3.5+1.21.1.jar
+Стало  forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar
+
+owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar
+https://www.curseforge.com/minecraft/mc-mods/owo-lib/files/9215303
+MIT
+SHA-256  5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256
+
+forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar
+https://www.curseforge.com/minecraft/mc-mods/forgified-fabric-api/files/9195559
+Apache-2.0
+SHA-256  8504d7ceedb7b537ab4b028c17a673e6d428298cc7fc6c330ba843b128361a8c
+
+Авторы owo-lib — glisco, Blodhgarm, BasiqueEvangelist, Noaaan.
+Авторы Forgified Fabric API — Sinytra, FabricMC.
+https://github.com/wisp-forest/owo-lib/issues/507
+https://github.com/neoforged/NeoForge/issues/3652

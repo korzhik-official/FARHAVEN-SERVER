@@ -1,0 +1,181 @@
+{
+	"autofocus_id": "6FC9427EE50A12A1",
+	"default_hide_dependency_lines": false,
+	"default_quest_shape": "",
+	"filename": "welcome",
+	"group": "069F820DA7EFD307",
+	"icon": {
+		"id": "minecolonies:supplychestdeployer"
+	},
+	"id": "02749EEDE4EB90CD",
+	"order_index": 0,
+	"quest_links": [ ],
+	"quests": [
+		{
+			"id": "6FC9427EE50A12A1",
+			"tasks": [
+				{
+					"id": "3DAFCB3AFBE1C4F4",
+					"type": "item",
+					"item": {
+						"id": "minecraft:torch",
+						"count": 1
+					},
+					"count": 8,
+					"consume_items": false
+				},
+				{
+					"id": "68A1F26DD19687E2",
+					"type": "item",
+					"item": {
+						"id": "minecraft:bread",
+						"count": 1
+					},
+					"count": 8,
+					"consume_items": false
+				},
+				{
+					"id": "0012F9C093940BFE",
+					"type": "item",
+					"item": {
+						"id": "minecraft:cobblestone",
+						"count": 1
+					},
+					"count": 32,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "416F3B98615B8410",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 0.0,
+			"y": 0.0
+		},
+		{
+			"id": "37B7549927F57E5A",
+			"tasks": [
+				{
+					"id": "78D09B02F7B1DE74",
+					"type": "item",
+					"item": {
+						"id": "comforts:sleeping_bag_white",
+						"count": 1
+					},
+					"count": 1,
+					"consume_items": false
+				},
+				{
+					"id": "39E5BBBF6BF093FA",
+					"type": "item",
+					"item": {
+						"id": "minecraft:campfire",
+						"count": 1
+					},
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "4102A10790D04822",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [
+				"6FC9427EE50A12A1"
+			],
+			"x": 3.0,
+			"y": 0.0
+		},
+		{
+			"id": "4BEAA148134A1B5B",
+			"tasks": [
+				{
+					"id": "2C899CC55FA2495F",
+					"type": "item",
+					"item": {
+						"id": "minecraft:compass",
+						"count": 1
+					},
+					"count": 1,
+					"consume_items": false
+				},
+				{
+					"id": "56D8AC6F87728695",
+					"type": "item",
+					"item": {
+						"id": "minecraft:map",
+						"count": 1
+					},
+					"count": 1,
+					"consume_items": false
+				},
+				{
+					"id": "520DF5570E2F2B06",
+					"type": "item",
+					"item": {
+						"id": "minecraft:writable_book",
+						"count": 1
+					},
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "256140A69CF9C3D5",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [
+				"6FC9427EE50A12A1"
+			],
+			"x": 0.0,
+			"y": 3.0
+		},
+		{
+			"id": "2D04641833B05C9F",
+			"tasks": [
+				{
+					"id": "35458C74B08018D8",
+					"type": "item",
+					"item": {
+						"id": "structurize:sceptergold",
+						"count": 1
+					},
+					"count": 1,
+					"consume_items": false
+				},
+				{
+					"id": "77CBD4433CD9A792",
+					"type": "item",
+					"item": {
+						"id": "minecolonies:blockhuttownhall",
+						"count": 1
+					},
+					"count": 1,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "0232B37E16E4AFCE",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [
+				"4BEAA148134A1B5B"
+			],
+			"x": 3.0,
+			"y": 3.0
+		}
+	]
+}

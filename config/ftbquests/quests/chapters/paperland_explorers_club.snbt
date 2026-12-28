@@ -1,0 +1,288 @@
+{
+	"autofocus_id": "73766DA362285F50",
+	"default_hide_dependency_lines": false,
+	"default_quest_shape": "circle",
+	"filename": "paperland_explorers_club",
+	"group": "1EED5585047FE151",
+	"hide_quest_until_deps_complete": false,
+	"icon": {
+		"id": "minecraft:brush"
+	},
+	"id": "3AEE327FAC0C3550",
+	"order_index": 4,
+	"quest_links": [ ],
+	"quests": [
+		{
+			"id": "73766DA362285F50",
+			"icon": {
+				"id": "minecraft:brush"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "62244896580D9196",
+					"item": {
+						"count": 1,
+						"id": "minecraft:brush"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "3D96A75332C8062A",
+					"item": {
+						"count": 1,
+						"id": "minecraft:spyglass"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": 0.0d,
+			"dependencies": [ ],
+			"rewards": [
+				{
+					"id": "5B395F5E7B275209",
+					"type": "xp",
+					"xp": 25
+				}
+			]
+		},
+		{
+			"id": "1B3B7227D40CD544",
+			"icon": {
+				"id": "minecraft:angler_pottery_sherd"
+			},
+			"tasks": [
+				{
+					"advancement": "minecraft:adventure/salvage_sherd",
+					"criterion": "",
+					"id": "452C1335ED2F1C4D",
+					"type": "advancement"
+				}
+			],
+			"x": 4.0d,
+			"y": -3.0d,
+			"dependencies": [
+				"73766DA362285F50"
+			],
+			"rewards": [
+				{
+					"id": "62AAB23C2A6682DD",
+					"type": "xp",
+					"xp": 40
+				}
+			]
+		},
+		{
+			"id": "1410B50CC4EBE985",
+			"icon": {
+				"id": "minecraft:decorated_pot"
+			},
+			"tasks": [
+				{
+					"advancement": "minecraft:adventure/craft_decorated_pot_using_only_sherds",
+					"criterion": "",
+					"id": "0793FCB40EBF2D00",
+					"type": "advancement"
+				}
+			],
+			"x": 6.0d,
+			"y": -3.0d,
+			"dependencies": [
+				"1B3B7227D40CD544"
+			],
+			"rewards": [
+				{
+					"id": "2C2F0C6598AB02C3",
+					"type": "xp",
+					"xp": 50
+				}
+			]
+		},
+		{
+			"id": "012E87863E8D3962",
+			"icon": {
+				"id": "minecraft:spyglass"
+			},
+			"tasks": [
+				{
+					"advancement": "minecraft:adventure/spyglass_at_parrot",
+					"criterion": "",
+					"id": "407CC6C2AC2DC67B",
+					"type": "advancement"
+				}
+			],
+			"x": 4.0d,
+			"y": -1.0d,
+			"dependencies": [
+				"73766DA362285F50"
+			],
+			"rewards": [
+				{
+					"id": "264FE01F0F14C344",
+					"type": "xp",
+					"xp": 35
+				}
+			]
+		},
+		{
+			"id": "36B02406007DE53D",
+			"icon": {
+				"id": "minecraft:armadillo_scute"
+			},
+			"tasks": [
+				{
+					"advancement": "minecraft:adventure/brush_armadillo",
+					"criterion": "",
+					"id": "529F2652DFD9C20F",
+					"type": "advancement"
+				}
+			],
+			"x": 4.0d,
+			"y": 1.0d,
+			"dependencies": [
+				"73766DA362285F50"
+			],
+			"rewards": [
+				{
+					"id": "7ADB03448E402598",
+					"type": "xp",
+					"xp": 35
+				}
+			]
+		},
+		{
+			"id": "3297F9C8107A7E72",
+			"icon": {
+				"id": "minecraft:axolotl_bucket"
+			},
+			"tasks": [
+				{
+					"advancement": "minecraft:husbandry/axolotl_in_a_bucket",
+					"criterion": "",
+					"id": "788A8F10D39896E2",
+					"type": "advancement"
+				}
+			],
+			"x": 4.0d,
+			"y": 3.0d,
+			"dependencies": [
+				"73766DA362285F50"
+			],
+			"rewards": [
+				{
+					"id": "474DF202DD264068",
+					"type": "xp",
+					"xp": 35
+				}
+			]
+		},
+		{
+			"id": "3E0FEC1AB10CB630",
+			"icon": {
+				"id": "minecraft:honey_bottle"
+			},
+			"tasks": [
+				{
+					"advancement": "minecraft:husbandry/safely_harvest_honey",
+					"criterion": "",
+					"id": "7F854CB3509458C0",
+					"type": "advancement"
+				}
+			],
+			"x": 6.0d,
+			"y": -1.0d,
+			"dependencies": [
+				"73766DA362285F50"
+			],
+			"rewards": [
+				{
+					"id": "120FBE9C3CB4C7F2",
+					"type": "xp",
+					"xp": 35
+				}
+			]
+		},
+		{
+			"id": "439E92861F8C663A",
+			"icon": {
+				"id": "minecraft:cookie"
+			},
+			"tasks": [
+				{
+					"advancement": "minecraft:husbandry/allay_deliver_item_to_player",
+					"criterion": "",
+					"id": "50265C5EC6EBC358",
+					"type": "advancement"
+				}
+			],
+			"x": 6.0d,
+			"y": 1.0d,
+			"dependencies": [
+				"73766DA362285F50"
+			],
+			"rewards": [
+				{
+					"id": "287225DDCB080055",
+					"type": "xp",
+					"xp": 50
+				}
+			]
+		},
+		{
+			"id": "5EC19D2E5E1E0B93",
+			"icon": {
+				"id": "minecraft:sniffer_egg"
+			},
+			"tasks": [
+				{
+					"advancement": "minecraft:husbandry/obtain_sniffer_egg",
+					"criterion": "",
+					"id": "402201684C9A1F78",
+					"type": "advancement"
+				}
+			],
+			"x": 8.0d,
+			"y": -3.0d,
+			"dependencies": [
+				"1B3B7227D40CD544"
+			],
+			"rewards": [
+				{
+					"id": "5450D924AB825A4F",
+					"type": "xp",
+					"xp": 60
+				}
+			]
+		},
+		{
+			"id": "5B9D37B4CA5BF3FA",
+			"icon": {
+				"id": "minecraft:sculk_sensor"
+			},
+			"tasks": [
+				{
+					"advancement": "minecraft:adventure/avoid_vibration",
+					"criterion": "",
+					"id": "3F5E992A6399328B",
+					"type": "advancement"
+				}
+			],
+			"x": 6.0d,
+			"y": 3.0d,
+			"dependencies": [
+				"73766DA362285F50"
+			],
+			"rewards": [
+				{
+					"id": "1EFB1C55E5CA80DB",
+					"type": "xp",
+					"xp": 50
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,1411 @@
+{
+  "id": "18C57172F489BFB2",
+  "filename": "farhaven_cataclysm",
+  "group": "1119A65207A12DE6",
+  "order_index": 5,
+  "icon": {
+    "id": "cataclysm:void_eye"
+  },
+  "default_quest_shape": "circle",
+  "default_hide_dependency_lines": false,
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_details_until_startable": false,
+  "quests": [
+    {
+      "id": "7FF68F5EBB819582",
+      "icon": {
+        "id": "minecraft:diamond_chestplate"
+      },
+      "x": 6.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:diamond_chestplate",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "60F5F59B3DBC77A9"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:shield",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "2C6C4F4B16D6CE7D"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:bow",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "2C47D94B325FD967"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "479352D8AE6E125A",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "57075BEE79756E8E",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:steak_and_potatoes",
+            "count": 1
+          },
+          "count": 6
+        },
+        {
+          "id": "7391C83423F0C915",
+          "type": "item",
+          "item": {
+            "id": "minecraft:arrow",
+            "count": 1
+          },
+          "count": 64
+        }
+      ],
+      "dependencies": [
+        "7F6A122477BA29B8"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "22893EE3AA006ADA",
+      "icon": {
+        "id": "cataclysm:monstrous_eye"
+      },
+      "x": 0.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:find_soul_black_smith",
+          "criterion": "",
+          "id": "3F333283FCF50164"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "034625A14FB9EF27",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "6B191F28906BF7F5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:magma_cream",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "5B983E2382213A1B",
+          "type": "item",
+          "item": {
+            "id": "minecraft:golden_carrot",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "491DDB212BA4B910",
+      "icon": {
+        "id": "cataclysm:infernal_forge"
+      },
+      "x": 0.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_monstrosity",
+          "criterion": "",
+          "id": "1464CBF268755C1B"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "1DFA0D44158E30E7",
+          "type": "xp",
+          "xp": 200
+        },
+        {
+          "id": "1814FB5115B7F7BB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:netherite_scrap",
+            "count": 1
+          },
+          "count": 4
+        },
+        {
+          "id": "4E3C97BAEA33B2BF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:obsidian",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "22893EE3AA006ADA"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "39B12E9C1278BDFE",
+      "icon": {
+        "id": "cataclysm:mech_eye"
+      },
+      "x": 4.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:find_ancient_factory",
+          "criterion": "",
+          "id": "39F65695D28C1B7A"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6D5F89A73EB25161",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "6897CE6787A611AE",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "4D76F2CD186809AE",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "1065A8A55DD1560A",
+      "icon": {
+        "id": "cataclysm:witherite_ingot"
+      },
+      "x": 4.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_harbinger",
+          "criterion": "",
+          "id": "47AAD1F998E79071"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "28A9CB3FCED07B83",
+          "type": "xp",
+          "xp": 200
+        },
+        {
+          "id": "3A89478A7F8AA42B",
+          "type": "item",
+          "item": {
+            "id": "cataclysm:ancient_metal_ingot",
+            "count": 1
+          },
+          "count": 8
+        },
+        {
+          "id": "4324A1578F4BAE7F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:comparator",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "39B12E9C1278BDFE"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "7BA307CF1FD1A0E8",
+      "icon": {
+        "id": "cataclysm:void_eye"
+      },
+      "x": 8.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:find_ruined_citadel",
+          "criterion": "",
+          "id": "2D4454BD672FC0CA"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7B58C9A03E886DD9",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "135BDE229AD71966",
+          "type": "item",
+          "item": {
+            "id": "minecraft:ender_pearl",
+            "count": 1
+          },
+          "count": 8
+        },
+        {
+          "id": "55E4CB2A6CFA8F0F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:chorus_fruit",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "3E37C1EF76175194",
+      "icon": {
+        "id": "cataclysm:void_core"
+      },
+      "x": 8.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_ender_guardian",
+          "criterion": "",
+          "id": "2E990E02A204D846"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "319394341B25EB1F",
+          "type": "xp",
+          "xp": 200
+        },
+        {
+          "id": "0CC969C89CC0020E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:ender_eye",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "11DEA93E38D644BD",
+          "type": "item",
+          "item": {
+            "id": "minecraft:shulker_shell",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "7BA307CF1FD1A0E8"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "6A09E61D95DF9053",
+      "icon": {
+        "id": "cataclysm:flame_eye"
+      },
+      "x": 12.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:find_burning_arena",
+          "criterion": "",
+          "id": "3B9A63ADE9115936"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6CE4D8B4F231FB07",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "07967D224C6567BA",
+          "type": "item",
+          "item": {
+            "id": "minecraft:blaze_powder",
+            "count": 1
+          },
+          "count": 16
+        },
+        {
+          "id": "434FECDEA598F70D",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:roast_chicken",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "27572C07639D21A6",
+      "icon": {
+        "id": "cataclysm:bulwark_of_the_flame"
+      },
+      "x": 12.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_ignis",
+          "criterion": "",
+          "id": "629ECB996778DBC7"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "02C61E46217E2BC0",
+          "type": "xp",
+          "xp": 200
+        },
+        {
+          "id": "56A866843760571A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "0A9F29E7CA8F7411",
+          "type": "item",
+          "item": {
+            "id": "minecraft:gold_ingot",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "6A09E61D95DF9053"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "1049A17CDA674346",
+      "icon": {
+        "id": "cataclysm:abyss_eye"
+      },
+      "x": 0.0,
+      "y": 12.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:find_sunken_city",
+          "criterion": "",
+          "id": "5F5BBE7D67215676"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6C1772D746B015C7",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "2C3048810EC9EA95",
+          "type": "item",
+          "item": {
+            "id": "minecraft:prismarine",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "3628EDC1FDBF20AA",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:fish_stew",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "11C7EB478DCB66BE",
+      "icon": {
+        "id": "cataclysm:tidal_claws"
+      },
+      "x": 0.0,
+      "y": 15.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_leviathan",
+          "criterion": "",
+          "id": "414A816DC3211980"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "63ECB279EFCFC838",
+          "type": "xp",
+          "xp": 200
+        },
+        {
+          "id": "3FA36A624549C933",
+          "type": "item",
+          "item": {
+            "id": "minecraft:heart_of_the_sea",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "5C09BCD5EB7DE8B1",
+          "type": "item",
+          "item": {
+            "id": "minecraft:nautilus_shell",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "1049A17CDA674346"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "1A8D40447E6CB9AF",
+      "icon": {
+        "id": "cataclysm:desert_eye"
+      },
+      "x": 4.0,
+      "y": 12.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:find_cursed_pyramid",
+          "criterion": "",
+          "id": "1F0F35503210AC75"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "3CBD4D6774E5462B",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "111750828BC78C99",
+          "type": "item",
+          "item": {
+            "id": "minecraft:golden_carrot",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "318B17A4080CA4A3",
+          "type": "item",
+          "item": {
+            "id": "minecraft:cut_sandstone",
+            "count": 1
+          },
+          "count": 48
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "399FA44EBD16980D",
+      "icon": {
+        "id": "cataclysm:remnant_skull"
+      },
+      "x": 4.0,
+      "y": 15.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_remnant",
+          "criterion": "",
+          "id": "43BBDEC162A143A4"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "33EC9C8A157AD407",
+          "type": "xp",
+          "xp": 200
+        },
+        {
+          "id": "67D382AB7D323FC5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:gold_block",
+            "count": 1
+          },
+          "count": 4
+        },
+        {
+          "id": "6E8F88D23E8942A3",
+          "type": "item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "1A8D40447E6CB9AF"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "5DACECF1C8BFDBC0",
+      "icon": {
+        "id": "cataclysm:cursed_eye"
+      },
+      "x": 8.0,
+      "y": 12.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:find_frosted_prison",
+          "criterion": "",
+          "id": "52C3B6D37AE77E46"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "3A000B1DF5F3FF50",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "383DFA9E6F742D45",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:hot_cocoa",
+            "count": 1
+          },
+          "count": 6
+        },
+        {
+          "id": "3F18E71D7FBB0C5C",
+          "type": "item",
+          "item": {
+            "id": "minecraft:leather",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "766A7660BE6C9BCB",
+      "icon": {
+        "id": "cataclysm:cursium_ingot"
+      },
+      "x": 8.0,
+      "y": 15.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_maledictus",
+          "criterion": "",
+          "id": "5DD19D9EDB26E41C"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "15E6686BDC9B4B19",
+          "type": "xp",
+          "xp": 200
+        },
+        {
+          "id": "7875E4264739D155",
+          "type": "item",
+          "item": {
+            "id": "cataclysm:black_steel_ingot",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "3304D57CFEE83504",
+          "type": "item",
+          "item": {
+            "id": "minecraft:amethyst_block",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "5DACECF1C8BFDBC0"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "1DD36B1F6D22BB6D",
+      "icon": {
+        "id": "cataclysm:storm_eye"
+      },
+      "x": 12.0,
+      "y": 12.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:find_acropolis",
+          "criterion": "",
+          "id": "53A933E17B1F915F"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5E02B7831D57B158",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "0380CCFBBC641E2F",
+          "type": "item",
+          "item": {
+            "id": "supplementaries:rope",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "27DF2F900496B508",
+          "type": "item",
+          "item": {
+            "id": "minecraft:wind_charge",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "27747AB18EF5FF0C",
+      "icon": {
+        "id": "cataclysm:essence_of_the_storm"
+      },
+      "x": 12.0,
+      "y": 15.5,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_scylla",
+          "criterion": "",
+          "id": "257506F4B5A9CD62"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "66A9139D4C823E8B",
+          "type": "xp",
+          "xp": 200
+        },
+        {
+          "id": "68C427727AB96CC7",
+          "type": "item",
+          "item": {
+            "id": "sophisticatedbackpacks:magnet_upgrade",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "764D3C5AF96FDFD5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:firework_rocket",
+            "count": 1
+          },
+          "count": 48
+        }
+      ],
+      "dependencies": [
+        "1DD36B1F6D22BB6D"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    },
+    {
+      "id": "37449ADEDB506721",
+      "icon": {
+        "id": "cataclysm:void_eye"
+      },
+      "x": 0.0,
+      "y": 20.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_ender_golem",
+          "criterion": "",
+          "id": "54035763A4ADB507"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "606130DC64BFAD52",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "3AFFA6D785121963",
+          "type": "item",
+          "item": {
+            "id": "minecraft:end_stone_bricks",
+            "count": 1
+          },
+          "count": 48
+        },
+        {
+          "id": "0D79A6E1A338984E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "58FD870ACD6DE1ED",
+      "icon": {
+        "id": "cataclysm:dying_ember"
+      },
+      "x": 4.0,
+      "y": 20.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_revenant",
+          "criterion": "",
+          "id": "7BB8FA5294F8AC0A"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "199AAE02158CA4FD",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "6A4DF4CCB82D43D0",
+          "type": "item",
+          "item": {
+            "id": "minecraft:blaze_rod",
+            "count": 1
+          },
+          "count": 8
+        },
+        {
+          "id": "3F7902EF16A6F140",
+          "type": "item",
+          "item": {
+            "id": "minecraft:soul_soil",
+            "count": 1
+          },
+          "count": 32
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "1B28DB838A51DAD7",
+      "icon": {
+        "id": "cataclysm:chitin_claw"
+      },
+      "x": 8.0,
+      "y": 20.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_clawdian",
+          "criterion": "",
+          "id": "47F4994169D57AE3"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6A68015AC8B9CD42",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "76E8D05C441E3CAA",
+          "type": "item",
+          "item": {
+            "id": "cataclysm:blessed_amethyst_crab_meat",
+            "count": 1
+          },
+          "count": 6
+        },
+        {
+          "id": "796A2190A7146F79",
+          "type": "item",
+          "item": {
+            "id": "minecraft:prismarine_shard",
+            "count": 1
+          },
+          "count": 32
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "39427A663A47A551",
+      "icon": {
+        "id": "cataclysm:mech_eye"
+      },
+      "x": 12.0,
+      "y": 20.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:mech_eye",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "47145B15960CEBA9"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:desert_eye",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "13E05FB0B00DB496"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:cursed_eye",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "7EFE26C54C46BC40"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:storm_eye",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "3F14C63120082FA8"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "30C8303D82067025",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "63921D4ED3C1D90C",
+          "type": "item",
+          "item": {
+            "id": "minecraft:ender_pearl",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "68EFCD98C88E739C",
+          "type": "item",
+          "item": {
+            "id": "minecraft:blaze_powder",
+            "count": 1
+          },
+          "count": 12
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "27301A7EEBBE578B",
+      "icon": {
+        "id": "cataclysm:ancient_metal_ingot"
+      },
+      "x": 0.0,
+      "y": 24.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:ancient_metal_ingot",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "31CF384DA7076C1F"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "2AEC172B1FC8D3E0",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "2E4781BE26DD3EBD",
+          "type": "item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 1
+          },
+          "count": 3
+        },
+        {
+          "id": "5221AB539BBD82D7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:golden_apple",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "491DDB212BA4B910",
+        "1065A8A55DD1560A",
+        "3E37C1EF76175194",
+        "27572C07639D21A6",
+        "11C7EB478DCB66BE",
+        "399FA44EBD16980D",
+        "766A7660BE6C9BCB",
+        "27747AB18EF5FF0C"
+      ],
+      "can_repeat": false,
+      "min_required_dependencies": 1
+    },
+    {
+      "id": "3D50526EDAF21325",
+      "icon": {
+        "id": "cataclysm:black_steel_ingot"
+      },
+      "x": 4.0,
+      "y": 24.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:ancient_metal_ingot",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false,
+          "id": "1883B08E8FBE5591"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:black_steel_ingot",
+            "count": 1
+          },
+          "count": 8,
+          "consume_items": false,
+          "id": "774B92BDE4AA66FD"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "3F534CF07693A6C0",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "6570991B5E3DB96C",
+          "type": "item",
+          "item": {
+            "id": "minecraft:anvil",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "4C333C29FB7D6C0F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal_block",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "7FF68F5EBB819582"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "7862CFAC79B4C1FC",
+      "icon": {
+        "id": "cataclysm:ignitium_ingot"
+      },
+      "x": 8.0,
+      "y": 24.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:ignitium_ingot",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "474AFF465560D727"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7795D040E6F6E03E",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "405E31A25406E6D4",
+          "type": "item",
+          "item": {
+            "id": "minecraft:netherite_upgrade_smithing_template",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "779FF82F517C01B8",
+          "type": "item",
+          "item": {
+            "id": "minecraft:crying_obsidian",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "27572C07639D21A6",
+        "491DDB212BA4B910"
+      ],
+      "can_repeat": false,
+      "min_required_dependencies": 1
+    },
+    {
+      "id": "037D22A6F29A7522",
+      "icon": {
+        "id": "cataclysm:cursium_ingot"
+      },
+      "x": 12.0,
+      "y": 24.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:cursium_ingot",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "0176B925407167F4"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "43AEE8D72AFB0ED8",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "3E144365F0B9BA85",
+          "type": "item",
+          "item": {
+            "id": "sophisticatedbackpacks:anvil_upgrade",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "4AD224BCAEA2CFEC",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lapis_lazuli",
+            "count": 1
+          },
+          "count": 48
+        }
+      ],
+      "dependencies": [
+        "766A7660BE6C9BCB"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "6D5D0CAA66C0A9CE",
+      "icon": {
+        "id": "cataclysm:essence_of_the_storm"
+      },
+      "x": 0.0,
+      "y": 28.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "cataclysm:essence_of_the_storm",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "566A86A299FC985C"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7C1E5B24C8F2B3D4",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "759D2E878D77252E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lightning_rod",
+            "count": 1
+          },
+          "count": 16
+        },
+        {
+          "id": "78A169AED1BC2B2A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_block",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "27747AB18EF5FF0C"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "170F1EB8B16AD6B7",
+      "icon": {
+        "id": "minecraft:diamond"
+      },
+      "x": 4.0,
+      "y": 28.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:diamond",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "378F117C8091370A"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "236E4389F10339B4",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "2F503737C12A82DF",
+          "type": "item",
+          "item": {
+            "id": "sophisticatedbackpacks:feeding_upgrade",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "6FFAC33A15E44D69",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:stuffed_pumpkin",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "491DDB212BA4B910",
+        "1065A8A55DD1560A",
+        "3E37C1EF76175194",
+        "27572C07639D21A6",
+        "11C7EB478DCB66BE",
+        "399FA44EBD16980D",
+        "766A7660BE6C9BCB",
+        "27747AB18EF5FF0C"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon",
+      "min_required_dependencies": 3
+    },
+    {
+      "id": "628CF4BA27C8F394",
+      "icon": {
+        "id": "cataclysm:music_disc_the_cataclysmfarer"
+      },
+      "x": 8.0,
+      "y": 28.0,
+      "tasks": [
+        {
+          "type": "advancement",
+          "advancement": "cataclysm:kill_all_bosses",
+          "criterion": "",
+          "id": "4597E1B7BB0B23B7"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "1E54C73D657EF727",
+          "type": "xp",
+          "xp": 400
+        },
+        {
+          "id": "627395443B8562EF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:netherite_ingot",
+            "count": 1
+          },
+          "count": 2
+        },
+        {
+          "id": "0910197CE5ACB7A1",
+          "type": "item",
+          "item": {
+            "id": "minecraft:enchanted_golden_apple",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "170F1EB8B16AD6B7"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    }
+  ],
+  "quest_links": [],
+  "images": [
+    {
+      "id": "501436A548F289A6",
+      "x": 6.0,
+      "y": -4.2,
+      "width": 4.6,
+      "height": 4.6,
+      "image": "cataclysm:textures/item/remnant_skull.png",
+      "rotation": 0.0,
+      "alpha": 255,
+      "order": -10,
+      "position_locked": true
+    }
+  ],
+  "autofocus_id": "7FF68F5EBB819582"
+}

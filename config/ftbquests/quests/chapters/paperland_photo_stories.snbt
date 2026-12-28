@@ -1,0 +1,219 @@
+{
+	"autofocus_id": "5AF3BA6CD326253A",
+	"default_hide_dependency_lines": false,
+	"default_quest_shape": "circle",
+	"filename": "paperland_photo_stories",
+	"group": "1EED5585047FE151",
+	"hide_quest_until_deps_complete": false,
+	"icon": {
+		"id": "exposure_polaroid:instant_camera"
+	},
+	"id": "7FBAFF0612D1D1BD",
+	"order_index": 2,
+	"quest_links": [ ],
+	"quests": [
+		{
+			"id": "5AF3BA6CD326253A",
+			"icon": {
+				"id": "exposure_polaroid:instant_camera"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "3A0B067C8AB90A96",
+					"item": {
+						"count": 1,
+						"id": "exposure_polaroid:instant_camera"
+					},
+					"type": "item"
+				}
+			],
+			"x": 2.0d,
+			"y": 0.0d,
+			"dependencies": [ ],
+			"rewards": [
+				{
+					"id": "5A3FA0651321352C",
+					"type": "xp",
+					"xp": 25
+				}
+			]
+		},
+		{
+			"id": "4A829CCFFE34F040",
+			"icon": {
+				"id": "exposure_polaroid:instant_black_and_white_slide"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "1225307F0B04FBB8",
+					"item": {
+						"count": 1,
+						"id": "exposure_polaroid:instant_black_and_white_slide"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 4L,
+					"id": "3BFE6D0222ECD7E7",
+					"item": {
+						"count": 1,
+						"id": "exposure_polaroid:instant_color_slide"
+					},
+					"type": "item"
+				}
+			],
+			"x": 4.0d,
+			"y": 0.0d,
+			"dependencies": [
+				"5AF3BA6CD326253A"
+			],
+			"rewards": [
+				{
+					"id": "029C07160CEBE64E",
+					"type": "xp",
+					"xp": 25
+				}
+			]
+		},
+		{
+			"id": "3C78A478617A9026",
+			"icon": {
+				"id": "exposure:album"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "7CC14DDB8AAFFFD3",
+					"item": {
+						"count": 1,
+						"id": "exposure:album"
+					},
+					"type": "item"
+				}
+			],
+			"x": 8.0d,
+			"y": 3.0d,
+			"dependencies": [
+				"4A829CCFFE34F040"
+			],
+			"rewards": [
+				{
+					"id": "6F1152289EA0E953",
+					"type": "xp",
+					"xp": 25
+				}
+			]
+		},
+		{
+			"id": "10DBD0AE522E8551",
+			"tasks": [
+				{
+					"id": "4F86001E7CF4D703",
+					"type": "advancement",
+					"advancement": "exposure:adventure/moment_in_time",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "0FAB21C29529E68E",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 0.0,
+			"y": 7.0
+		},
+		{
+			"id": "51C75437EC150E12",
+			"tasks": [
+				{
+					"id": "7FC1B4DE17F294F2",
+					"type": "advancement",
+					"advancement": "exposure:adventure/spotlight",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "369C7936EAF02C6E",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 3.0,
+			"y": 7.0
+		},
+		{
+			"id": "6A1839B5733E21C6",
+			"tasks": [
+				{
+					"id": "10F9F2F60ADC44DC",
+					"type": "advancement",
+					"advancement": "exposure:adventure/lights_up",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "5B9712788A12EDD4",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 6.0,
+			"y": 7.0
+		},
+		{
+			"id": "0734456FAE2FE4F1",
+			"tasks": [
+				{
+					"id": "56D9989A91A14D54",
+					"type": "advancement",
+					"advancement": "exposure:adventure/family_portrait",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "072827E5F2BDE5A0",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 9.0,
+			"y": 7.0
+		},
+		{
+			"id": "24075BBB22EEE0D1",
+			"tasks": [
+				{
+					"id": "2378836BD3887D79",
+					"type": "advancement",
+					"advancement": "exposure:adventure/photos_of_spider_man",
+					"criterion": ""
+				}
+			],
+			"rewards": [
+				{
+					"id": "4359B1B84945C52F",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 12.0,
+			"y": 7.0
+		}
+	]
+}

@@ -1,0 +1,2 @@
+Create: Connected by Lysine (AGPL-3.0). The launcher obtains the official binary referenced by manifest.json. Development sources and build tools are not shipped in this modpack.
+Source commit: https://github.com/hlysine/create_connected/tree/c9eb83823253feb27d62f06d24fb0440bdb11f7e

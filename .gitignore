@@ -39,3 +39,22 @@ options.txt
 servers.dat*
 .DS_Store
 Thumbs.db
+
+# Private server files
+server.properties
+server(1).properties
+server(2).properties
+.env
+.env.*
+ops.json
+whitelist.json
+usercache.json
+banned-ips.json
+banned-players.json
+
+# Server runtime
+logs/
+crash-reports/
+world/
+farhaven_new/
+backups/

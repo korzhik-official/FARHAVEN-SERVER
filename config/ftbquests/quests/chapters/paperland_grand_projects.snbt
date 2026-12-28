@@ -1,0 +1,289 @@
+{
+	"autofocus_id": "5D483F7AD6AD70B2",
+	"default_hide_dependency_lines": false,
+	"default_quest_shape": "circle",
+	"filename": "paperland_grand_projects",
+	"group": "1EED5585047FE151",
+	"hide_quest_until_deps_complete": false,
+	"icon": {
+		"id": "minecraft:bell"
+	},
+	"id": "2F505B9C7D8D9660",
+	"order_index": 5,
+	"quest_links": [ ],
+	"quests": [
+		{
+			"id": "5D483F7AD6AD70B2",
+			"icon": {
+				"id": "croptopia:pizza"
+			},
+			"tasks": [
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "57BBC88B29E2F51E",
+					"item": {
+						"count": 1,
+						"id": "croptopia:pizza"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "0EBC176E5F85CFF9",
+					"item": {
+						"count": 1,
+						"id": "croptopia:sushi"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "50A95E0F3A312E1C",
+					"item": {
+						"count": 1,
+						"id": "croptopia:fruit_salad"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "04C69CA3C7499D14",
+					"item": {
+						"count": 1,
+						"id": "brewinandchewin:cocoa_fudge"
+					},
+					"type": "item"
+				},
+				{
+					"consume_items": false,
+					"count": 1L,
+					"id": "14F70D1F0B848A9B",
+					"item": {
+						"count": 1,
+						"id": "farmersdelight:apple_pie"
+					},
+					"type": "item"
+				}
+			],
+			"x": 6.0d,
+			"y": -2.0d,
+			"dependencies": [ ],
+			"rewards": [
+				{
+					"id": "7F41AE9AC5BB52E5",
+					"type": "xp",
+					"xp": 45
+				}
+			]
+		},
+		{
+			"id": "63043924B607C96C",
+			"tasks": [
+				{
+					"id": "64A88F2074314C87",
+					"type": "item",
+					"item": {
+						"id": "minecraft:stone_bricks",
+						"count": 1
+					},
+					"count": 128,
+					"consume_items": false
+				},
+				{
+					"id": "71E60EA263D05DBD",
+					"type": "item",
+					"item": {
+						"id": "minecraft:stone_brick_stairs",
+						"count": 1
+					},
+					"count": 32,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "7019BFF454D97216",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 0.0,
+			"y": 5.0
+		},
+		{
+			"id": "05290ED54FCC98A1",
+			"tasks": [
+				{
+					"id": "65F83AC752204E91",
+					"type": "item",
+					"item": {
+						"id": "minecraft:lantern",
+						"count": 1
+					},
+					"count": 16,
+					"consume_items": false
+				},
+				{
+					"id": "109FB594806BE174",
+					"type": "item",
+					"item": {
+						"id": "minecraft:chain",
+						"count": 1
+					},
+					"count": 16,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "173ABDA04C6502C2",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 3.0,
+			"y": 5.0
+		},
+		{
+			"id": "618EE2757876C5B3",
+			"tasks": [
+				{
+					"id": "6A2B26E71EE471CC",
+					"type": "item",
+					"item": {
+						"id": "minecraft:bookshelf",
+						"count": 1
+					},
+					"count": 16,
+					"consume_items": false
+				},
+				{
+					"id": "43D33DD28ED6870E",
+					"type": "item",
+					"item": {
+						"id": "minecraft:lectern",
+						"count": 1
+					},
+					"count": 2,
+					"consume_items": false
+				},
+				{
+					"id": "6A345B55321B4BDF",
+					"type": "item",
+					"item": {
+						"id": "minecraft:writable_book",
+						"count": 1
+					},
+					"count": 4,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "0374D665669AC7D3",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 6.0,
+			"y": 5.0
+		},
+		{
+			"id": "1CBF666026B7D301",
+			"tasks": [
+				{
+					"id": "207A979825C1BB22",
+					"type": "item",
+					"item": {
+						"id": "minecraft:glass",
+						"count": 1
+					},
+					"count": 64,
+					"consume_items": false
+				},
+				{
+					"id": "06C2B09D39E7AC59",
+					"type": "item",
+					"item": {
+						"id": "minecraft:flower_pot",
+						"count": 1
+					},
+					"count": 16,
+					"consume_items": false
+				},
+				{
+					"id": "7D0F9822C7764F74",
+					"type": "item",
+					"item": {
+						"id": "minecraft:lantern",
+						"count": 1
+					},
+					"count": 8,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "7E97D5F281C27FAA",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 9.0,
+			"y": 5.0
+		},
+		{
+			"id": "511CE28EB9349A23",
+			"tasks": [
+				{
+					"id": "3432911B3E1C6C86",
+					"type": "item",
+					"item": {
+						"id": "minecraft:campfire",
+						"count": 1
+					},
+					"count": 4,
+					"consume_items": false
+				},
+				{
+					"id": "528B0E5E133AFB6F",
+					"type": "item",
+					"item": {
+						"id": "minecraft:barrel",
+						"count": 1
+					},
+					"count": 4,
+					"consume_items": false
+				},
+				{
+					"id": "12F47A1BBE0DEF98",
+					"type": "item",
+					"item": {
+						"id": "minecraft:bread",
+						"count": 1
+					},
+					"count": 32,
+					"consume_items": false
+				}
+			],
+			"rewards": [
+				{
+					"id": "3E513F30AF00AA2C",
+					"type": "xp",
+					"xp": 50
+				}
+			],
+			"dependencies": [ ],
+			"x": 12.0,
+			"y": 5.0
+		}
+	]
+}

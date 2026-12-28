@@ -1,0 +1,1082 @@
+{
+  "id": "230FE4A247537DFA",
+  "filename": "farhaven_ru",
+  "group": "1119A65207A12DE6",
+  "order_index": 2,
+  "icon": {
+    "id": "regions_unexplored:blue_bioshroom"
+  },
+  "default_quest_shape": "circle",
+  "default_hide_dependency_lines": false,
+  "hide_quest_until_deps_complete": false,
+  "hide_quest_details_until_startable": false,
+  "quests": [
+    {
+      "id": "51372DD23D315403",
+      "icon": {
+        "id": "minecraft:iron_pickaxe"
+      },
+      "x": 6.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_pickaxe",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "4057AB60DAE999CC"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:torch",
+            "count": 1
+          },
+          "count": 32,
+          "consume_items": false,
+          "id": "1DD3A4AAA93E9AE9"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "23B88404D968F1E4",
+          "type": "xp",
+          "xp": 10
+        },
+        {
+          "id": "0F4DA9338AB0AED1",
+          "type": "item",
+          "item": {
+            "id": "minecraft:torch",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "2E3EF5EDA3673F98",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:vegetable_soup",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "7F6A122477BA29B8"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "0741CB607CE2FB23",
+      "icon": {
+        "id": "regions_unexplored:lavender_wisteria_sapling"
+      },
+      "x": 0.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:lavender_wisteria_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:wisteria_grove",
+          "id": "1E346EB6E02EE0A9"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4248E3C0CB16E82C",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "6B0505705A011846",
+          "type": "item",
+          "item": {
+            "id": "minecraft:magenta_dye",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "4A4C41C46471A8A5",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:canvas",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "06DA699D342518F4",
+      "icon": {
+        "id": "regions_unexplored:magnolia_sapling"
+      },
+      "x": 4.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:magnolia_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:magnolia_woodland",
+          "id": "0A073F272441F73F"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "363E3F09ADD2DFE8",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "19E678ED23833F49",
+          "type": "item",
+          "item": {
+            "id": "minecraft:white_dye",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "5884B54BAC30587B",
+          "type": "item",
+          "item": {
+            "id": "minecraft:birch_fence",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "1E0D86BE5F5A8017",
+      "icon": {
+        "id": "regions_unexplored:orange_maple_sapling"
+      },
+      "x": 8.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:orange_maple_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:autumnal_maple_forest",
+          "id": "42C5A3EC46F85B99"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "59AF4F3EBE6DA16E",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "529D6C5A2080A0FF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:orange_dye",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "4B6887A79DBD6BE6",
+          "type": "item",
+          "item": {
+            "id": "minecraft:honeycomb",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "515473CC0830B5F4",
+      "icon": {
+        "id": "regions_unexplored:redwood_sapling"
+      },
+      "x": 12.0,
+      "y": 4.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:redwood_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:redwoods",
+          "id": "25F4B3FF986B64DC"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6366E7F42D0D9A9D",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "48109DE90507692F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:ladder",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "1F0CB6E17E8F6F5F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_bars",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "6EFBCD953F0281D3",
+      "icon": {
+        "id": "regions_unexplored:cypress_sapling"
+      },
+      "x": 0.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:cypress_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:bayou",
+          "id": "695FE216DC8F7E39"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "36287FE3809C0811",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "03F9E5E887071E31",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lily_pad",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "7221A5ACB60D5FB3",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:fish_stew",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "0D75CD695BDACE94",
+      "icon": {
+        "id": "regions_unexplored:flowering_sapling"
+      },
+      "x": 4.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:flowering_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:chalk_cliffs",
+          "id": "1346FDF85BDB696C"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "24A7201E7154636E",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "5E58B86398A7BE2A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:calcite",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "18FDF8AEC8C51A42",
+          "type": "item",
+          "item": {
+            "id": "minecraft:smooth_quartz",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "1EB59AB7A244FF95",
+      "icon": {
+        "id": "regions_unexplored:joshua_sapling"
+      },
+      "x": 8.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:joshua_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:joshua_desert",
+          "id": "56663F2437329B9C"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "13CC5B7A8B4A8EB9",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "0580086D6AA098B7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:terracotta",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "1F6C9E48E5F156F9",
+          "type": "item",
+          "item": {
+            "id": "minecraft:flower_pot",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "3DF704AA2B8A2281",
+      "icon": {
+        "id": "regions_unexplored:pine_sapling"
+      },
+      "x": 12.0,
+      "y": 7.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:pine_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:frozen_tundra",
+          "id": "7D2D7B4FCCB39E2F"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7924364115ADE815",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "3B9BD75C73D17DCD",
+          "type": "item",
+          "item": {
+            "id": "comforts:sleeping_bag_white",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "4933B439759EC0D1",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:apple_cider",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "4FA9252F0386D2ED",
+      "icon": {
+        "id": "minecraft:spruce_sapling"
+      },
+      "x": 0.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "minecraft:spruce_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:spires",
+          "id": "4448778BE79ED4D4"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "207059FDEA78E616",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "26319B530587D365",
+          "type": "item",
+          "item": {
+            "id": "minecraft:scaffolding",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "127FF09CCED15313",
+          "type": "item",
+          "item": {
+            "id": "supplementaries:rope",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "5923E8B2247A2318",
+      "icon": {
+        "id": "regions_unexplored:blue_bioshroom"
+      },
+      "x": 4.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:blue_bioshroom"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:bioshroom_caves",
+          "id": "5DDCC99E387D83F6"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "675814F06FAD568A",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "6C58A547F0A8C111",
+          "type": "item",
+          "item": {
+            "id": "minecraft:shroomlight",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "7C70E1145B911088",
+          "type": "item",
+          "item": {
+            "id": "minecraft:brown_mushroom",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "0157B159503670EC",
+      "icon": {
+        "id": "regions_unexplored:prismarite_cluster"
+      },
+      "x": 8.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:prismarite_cluster"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:prismachasm",
+          "id": "302727D21A906589"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "23A47A7BD878320C",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "7BA895549CBFA3E9",
+          "type": "item",
+          "item": {
+            "id": "minecraft:amethyst_shard",
+            "count": 1
+          },
+          "count": 24
+        },
+        {
+          "id": "14471DEDF98D1434",
+          "type": "item",
+          "item": {
+            "id": "minecraft:tinted_glass",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "04FBE4EEA9825EFB",
+      "icon": {
+        "id": "minecraft:redstone"
+      },
+      "x": 12.0,
+      "y": 11.0,
+      "tasks": [
+        {
+          "icon": {
+            "id": "minecraft:redstone"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:redstone_caves",
+          "id": "6CA85ECEBADD9F21"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5CDA3BCA62F2E150",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "4C5ADAB632387930",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "2F7A061C6DA46A6A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:repeater",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "64FC368BAB6A48C7",
+      "icon": {
+        "id": "regions_unexplored:brimwood_sapling"
+      },
+      "x": 0.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:brimwood_sapling"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:infernal_holt",
+          "id": "369F14679328B896"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7C46F56B119D5AD5",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "590084D83C44D565",
+          "type": "item",
+          "item": {
+            "id": "minecraft:basalt",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "0572761102590693",
+          "type": "item",
+          "item": {
+            "id": "minecraft:magma_cream",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "6D5420DEA4ABA487",
+      "icon": {
+        "id": "regions_unexplored:mycotoxic_mushrooms"
+      },
+      "x": 4.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "icon": {
+            "id": "regions_unexplored:mycotoxic_mushrooms"
+          },
+          "type": "biome",
+          "biome": "regions_unexplored:mycotoxic_undergrowth",
+          "id": "4C23713CBB848D79"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "06ABF5815F08B10A",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "74ECB360E94EEE31",
+          "type": "item",
+          "item": {
+            "id": "minecraft:nether_wart",
+            "count": 1
+          },
+          "count": 16
+        },
+        {
+          "id": "54486E89AB83F57D",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:mushroom_rice",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "6211CC82A8752804",
+      "icon": {
+        "id": "regions_unexplored:eucalyptus_log"
+      },
+      "x": 8.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:eucalyptus_log",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false,
+          "id": "189C7376C08C0CF7"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:magnolia_log",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false,
+          "id": "6D4EC9B77A088A15"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:blackwood_log",
+            "count": 1
+          },
+          "count": 16,
+          "consume_items": false,
+          "id": "1F929554F53F53EF"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "3045EF31AA7E78E7",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "193C0F9D4AAC457C",
+          "type": "item",
+          "item": {
+            "id": "farmersdelight:cutting_board",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "2AD783CE34DAF7E7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "4A2A12BCE3D10876",
+      "icon": {
+        "id": "regions_unexplored:blue_bioshroom"
+      },
+      "x": 12.0,
+      "y": 14.5,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:blue_bioshroom",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "33C3A1077FBB5B33"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:green_bioshroom",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "35819297467FE04B"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:pink_bioshroom",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "11B34564494C299E"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:yellow_bioshroom",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "6C424258CB7956B0"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "049DE2F7B7C4A920",
+          "type": "xp",
+          "xp": 60
+        },
+        {
+          "id": "4383670DC36C6D9D",
+          "type": "item",
+          "item": {
+            "id": "minecraft:shroomlight",
+            "count": 1
+          },
+          "count": 16
+        },
+        {
+          "id": "52548C8B6D8A42AD",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glowstone",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "567BDB71FA07E4DB",
+      "icon": {
+        "id": "regions_unexplored:joshua_sapling"
+      },
+      "x": 0.0,
+      "y": 18.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:eucalyptus_sapling",
+            "count": 1
+          },
+          "count": 2,
+          "consume_items": false,
+          "id": "1F7A195EB5301997"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:cypress_sapling",
+            "count": 1
+          },
+          "count": 2,
+          "consume_items": false,
+          "id": "2BFA1D6F7F247D16"
+        },
+        {
+          "type": "item",
+          "item": {
+            "id": "regions_unexplored:joshua_sapling",
+            "count": 1
+          },
+          "count": 2,
+          "consume_items": false,
+          "id": "653CF0442971AAB7"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "0152520C92DED89E",
+          "type": "xp",
+          "xp": 30
+        },
+        {
+          "id": "6C6BE6EB46091CB4",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 32
+        },
+        {
+          "id": "111C14597AB2FCC9",
+          "type": "item",
+          "item": {
+            "id": "minecraft:moss_carpet",
+            "count": 1
+          },
+          "count": 24
+        }
+      ],
+      "dependencies": [
+        "51372DD23D315403"
+      ],
+      "can_repeat": false
+    },
+    {
+      "id": "10536FFC20037F20",
+      "icon": {
+        "id": "minecraft:filled_map"
+      },
+      "x": 4.0,
+      "y": 18.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:filled_map",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "782BBB1C8F78DC62"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6BEAB586F4FD116A",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "52F23DBACE6AB2C8",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glow_item_frame",
+            "count": 1
+          },
+          "count": 12
+        },
+        {
+          "id": "2D6BF73257ACAB37",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 32
+        }
+      ],
+      "dependencies": [
+        "0741CB607CE2FB23",
+        "06DA699D342518F4",
+        "1E0D86BE5F5A8017",
+        "515473CC0830B5F4",
+        "6EFBCD953F0281D3",
+        "0D75CD695BDACE94",
+        "1EB59AB7A244FF95",
+        "3DF704AA2B8A2281",
+        "4FA9252F0386D2ED",
+        "5923E8B2247A2318",
+        "0157B159503670EC",
+        "04FBE4EEA9825EFB",
+        "64FC368BAB6A48C7",
+        "6D5420DEA4ABA487"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon",
+      "min_required_dependencies": 10
+    },
+    {
+      "id": "11C6427E0D99B97A",
+      "icon": {
+        "id": "regions_unexplored:blue_bioshroom"
+      },
+      "x": 8.0,
+      "y": 18.0,
+      "tasks": [
+        {
+          "type": "item",
+          "item": {
+            "id": "minecraft:writable_book",
+            "count": 1
+          },
+          "count": 1,
+          "consume_items": false,
+          "id": "688B5F84331C231E"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "47589258238B5228",
+          "type": "xp",
+          "xp": 150
+        },
+        {
+          "id": "3F050ED19F20BCD0",
+          "type": "item",
+          "item": {
+            "id": "sophisticatedbackpacks:filter_upgrade",
+            "count": 1
+          },
+          "count": 1
+        },
+        {
+          "id": "37D9BC2468F10E1D",
+          "type": "item",
+          "item": {
+            "id": "minecraft:amethyst_block",
+            "count": 1
+          },
+          "count": 16
+        }
+      ],
+      "dependencies": [
+        "10536FFC20037F20",
+        "6211CC82A8752804",
+        "4A2A12BCE3D10876",
+        "567BDB71FA07E4DB"
+      ],
+      "can_repeat": false,
+      "shape": "hexagon"
+    }
+  ],
+  "quest_links": [],
+  "images": [
+    {
+      "id": "75D840F972967849",
+      "x": 6.0,
+      "y": -4.2,
+      "width": 4.6,
+      "height": 4.6,
+      "image": "farhaven:textures/quests/ru.png",
+      "rotation": 0.0,
+      "alpha": 255,
+      "order": -10,
+      "position_locked": true
+    }
+  ],
+  "autofocus_id": "51372DD23D315403"
+}
